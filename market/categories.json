@@ -298,10 +298,10 @@
       "category": "engineering",
       "tags": ["architecture", "interfaces", "modules", "maintainability"],
       "runtime": ["portable"],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "license": "MIT",
       "riskLevel": "medium",
-      "source": "https://github.com/mattpocock/skills/tree/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/codebase-design",
+      "source": "https://github.com/mattpocock/skills/tree/7739eaed7f8f3915437a8def198a6d0d7206dbc7/skills/engineering/codebase-design",
       "detail": {
         "displayName": "代码库模块设计",
         "summary": "用深模块、接口、接缝、杠杆和局部性等概念改善模块边界、可测试性与维护性。",
@@ -315,17 +315,17 @@
       "category": "engineering",
       "tags": ["domain", "architecture", "glossary", "adr"],
       "runtime": ["portable"],
-      "version": "0.1.1",
+      "version": "0.2.0",
       "license": "MIT",
       "riskLevel": "medium",
-      "source": "https://github.com/mattpocock/skills/tree/8b78b531ab965735c5dc74f6f7a219e1e37326df/skills/engineering/domain-modeling",
+      "source": "https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling",
       "detail": {
         "displayName": "领域建模",
-        "summary": "澄清业务术语、边界和架构决策，并在用户确认后沉淀到领域上下文与 ADR。",
-        "useCases": ["停车充电业务建模", "领域术语统一", "架构决策记录"],
-        "capabilities": ["术语澄清", "边界场景推演", "上下文维护", "ADR 判断"],
+        "summary": "澄清业务术语、关系边界和架构决策，并在用户确认后沉淀到 GLOSSARY.md（兼容既有 CONTEXT.md）与 ADR。",
+        "useCases": ["业务领域建模", "领域术语与关系表统一", "架构决策记录"],
+        "capabilities": ["术语澄清", "定义内术语关系加粗", "边界场景推演", "ADR 判断"],
         "requirements": ["明确的业务背景和目标代码库"],
-        "permissions": ["读取业务代码和文档", "经确认后写入 CONTEXT.md 或 ADR"]
+        "permissions": ["读取业务代码和文档", "经确认后写入 GLOSSARY.md（或既有 CONTEXT.md）与 ADR"]
       }
     },
     "resolving-merge-conflicts": {
@@ -482,17 +482,17 @@
       "category": "design",
       "tags": ["ui", "accessibility", "review"],
       "runtime": ["portable"],
-      "version": "1.0.1",
+      "version": "1.1.0",
       "license": "MIT",
-      "riskLevel": "medium",
-      "source": "https://github.com/vercel-labs/agent-skills/tree/7c180d9044c9ae2b442b567aad4e42a28dd5ed62/skills/web-design-guidelines",
+      "riskLevel": "low",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines",
       "detail": {
         "displayName": "Web 界面规范审查",
-        "summary": "对照 Vercel Web Interface Guidelines 审查 UI 代码的可访问性、交互与排版；规则源已固定到指定 commit。",
+        "summary": "对照离线内置的固定版本 Vercel Web Interface Guidelines（references/command.md）审查 UI 代码的可访问性、交互与排版。",
         "useCases": ["UI 代码评审", "可访问性检查", "设计规范审计"],
-        "capabilities": ["规范对照审查", "file:line 级发现输出"],
-        "requirements": ["需要联网获取固定版本的规则文件"],
-        "permissions": ["读取 UI 代码", "从固定 URL 拉取规则"]
+        "capabilities": ["离线规范对照审查", "file:line 级发现输出"],
+        "requirements": ["待审查的前端 UI 代码文件"],
+        "permissions": ["只读访问 UI 代码与内置规则文件"]
       }
     },
     "security-best-practices": {
@@ -535,7 +535,7 @@
       "version": "3.1.0",
       "license": "Apache-2.0",
       "riskLevel": "low",
-      "source": "https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/deliver-prd",
+      "source": "https://github.com/product-on-purpose/pm-skills/tree/9b920db418c5bf641edea9afb4915a286e1d42ea/skills/deliver-prd",
       "detail": {
         "displayName": "产品需求文档（PRD）",
         "summary": "把问题、目标、可测试需求、范围、AI 行为证据与执行交接契约组织成工程可落地的 PRD。",
@@ -631,6 +631,47 @@
         "permissions": [
           "读取目标源代码与文档",
           "在隔离环境启动测试进程"
+        ]
+      }
+    },
+    "humanize-ppt": {
+      "category": "knowledge",
+      "tags": [
+        "presentation",
+        "ppt",
+        "pptx",
+        "html-slides",
+        "ast",
+        "outline-director",
+        "checkup"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "version": "1.1.2",
+      "license": "MIT",
+      "riskLevel": "medium",
+      "source": "https://github.com/LearnPrompt/humanize-ppt/tree/ff96752c04ce4902d9a714da9fb72db6c1fb4f4b",
+      "detail": {
+        "displayName": "Humanize PPT 演讲导演与体检",
+        "summary": "基于 AST（观众状态转移）把原始资料编排成可上台讲的演示大纲、逐页视觉素材计划与渲染后演讲体检（--qa-from），与下游 HTML/PPTX 渲染器热插拔配合。",
+        "useCases": [
+          "从笔记/文档/转写稿规划演讲型 PPT 大纲",
+          "逐页决定配图、SVG 图表与短视频素材位",
+          "对已渲染的 HTML 幻灯片或原生 .pptx 做演讲体检与修复指令输出"
+        ],
+        "capabilities": [
+          "AST 观众状态转移大纲与讲者意图生成",
+          "逐页媒体决策与独立 presenter-shell.html 基线",
+          "上限 3 轮的 HTML / OOXML PPTX 演讲体检"
+        ],
+        "requirements": [
+          "Python 3 标准库即可运行 brief 与 OOXML 体检（无需外部 API key）",
+          "最终幻灯片渲染交由下游渲染器（如 anbeime-pptx-generator、HTML slides 或 ppt-master）"
+        ],
+        "permissions": [
+          "读取原始材料与待体检的 HTML/PPTX 文件",
+          "在独立运行目录写入大纲契约、体检报告与修复提示词"
         ]
       }
     }

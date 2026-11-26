@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-11-06T09:05:36Z",
+  "generatedAt": "2026-11-26T16:12:11Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -443,9 +443,9 @@
         "claude": "~/.claude/skills/codebase-design",
         "portable": "~/.agents/skills/codebase-design"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "license": "MIT",
-      "source": "https://github.com/mattpocock/skills/tree/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/codebase-design",
+      "source": "https://github.com/mattpocock/skills/tree/7739eaed7f8f3915437a8def198a6d0d7206dbc7/skills/engineering/codebase-design",
       "riskLevel": "medium",
       "path": "skills/codebase-design",
       "detail": {
@@ -473,13 +473,13 @@
       },
       "archive": {
         "path": "dist/skills/codebase-design.zip",
-        "sha256": "5f1ea944f4e84f78e59faab3d7df388bd8515c06e6c0519f8f375966d7b25c19",
-        "size": 6785
+        "sha256": "46662d2395819938145ae617d43f755ea7cbc038a72327f8eae0adfc0556bb42",
+        "size": 6830
       },
       "teleagentArchive": {
         "path": "dist/teleagent/codebase-design.zip",
-        "sha256": "cb6b9dde6ae5b127e3e988a83c88cedae054a20a1f49f5a4673d3ff933b6d7fd",
-        "size": 6625
+        "sha256": "02d1cc245d8a0df4e4f89cc9b9f51e5a3e6dbfbf38a135699ac7a5a05a66410e",
+        "size": 6670
       }
     },
     {
@@ -732,7 +732,7 @@
       },
       "version": "3.1.0",
       "license": "Apache-2.0",
-      "source": "https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/deliver-prd",
+      "source": "https://github.com/product-on-purpose/pm-skills/tree/9b920db418c5bf641edea9afb4915a286e1d42ea/skills/deliver-prd",
       "riskLevel": "low",
       "path": "skills/deliver-prd",
       "detail": {
@@ -760,13 +760,13 @@
       },
       "archive": {
         "path": "dist/skills/deliver-prd.zip",
-        "sha256": "91d885d339b47756ac237b60b1ae7f03930c4c2936418c50120dc1b15623f298",
-        "size": 26140
+        "sha256": "3319260d5c3afde76b5916babc8e469ee69635cda14b88b86907257fb345cb9c",
+        "size": 26282
       },
       "teleagentArchive": {
         "path": "dist/teleagent/deliver-prd.zip",
-        "sha256": "a3446a71f883efc6256878510b082295c127303b3730137aae28f52515a0cddc",
-        "size": 25996
+        "sha256": "65379f414efdc3b03a2c218062ab16b53e634bb27a5ff3576f7bbf5d2a274f76",
+        "size": 26138
       }
     },
     {
@@ -1004,7 +1004,7 @@
     {
       "id": "domain-modeling",
       "name": "domain-modeling",
-      "description": "Build and sharpen a project's domain model. Use when discussing codebase or domain terminology, defining a ubiquitous language, writing or editing a CONTEXT.md, or recording or editing an ADR.",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase or domain terminology, defining a ubiquitous language, writing or editing a GLOSSARY.md (or legacy CONTEXT.md), or recording or editing an ADR.",
       "category": "engineering",
       "tags": [
         "domain",
@@ -1020,23 +1020,23 @@
         "claude": "~/.claude/skills/domain-modeling",
         "portable": "~/.agents/skills/domain-modeling"
       },
-      "version": "0.1.1",
+      "version": "0.2.0",
       "license": "MIT",
-      "source": "https://github.com/mattpocock/skills/tree/8b78b531ab965735c5dc74f6f7a219e1e37326df/skills/engineering/domain-modeling",
+      "source": "https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling",
       "riskLevel": "medium",
       "path": "skills/domain-modeling",
       "detail": {
         "displayName": "领域建模",
-        "summary": "澄清业务术语、边界和架构决策，并在用户确认后沉淀到领域上下文与 ADR。",
+        "summary": "澄清业务术语、关系边界和架构决策，并在用户确认后沉淀到 GLOSSARY.md（兼容既有 CONTEXT.md）与 ADR。",
         "useCases": [
-          "停车充电业务建模",
-          "领域术语统一",
+          "业务领域建模",
+          "领域术语与关系表统一",
           "架构决策记录"
         ],
         "capabilities": [
           "术语澄清",
+          "定义内术语关系加粗",
           "边界场景推演",
-          "上下文维护",
           "ADR 判断"
         ],
         "requirements": [
@@ -1044,19 +1044,19 @@
         ],
         "permissions": [
           "读取业务代码和文档",
-          "经确认后写入 CONTEXT.md 或 ADR"
+          "经确认后写入 GLOSSARY.md（或既有 CONTEXT.md）与 ADR"
         ],
         "markdownPath": "details/domain-modeling.md"
       },
       "archive": {
         "path": "dist/skills/domain-modeling.zip",
-        "sha256": "ca5ae6019f43122db7a86ba8d845b8683bb3b7b8da91f1212258e5ce25f6cb92",
-        "size": 5719
+        "sha256": "ba320259cdea01c9f5fede354f501a192419af21ca8b61550ec76c818441a36b",
+        "size": 5906
       },
       "teleagentArchive": {
         "path": "dist/teleagent/domain-modeling.zip",
-        "sha256": "2315248f3b3eed68ef6698d35032ca9795d91d86b4ad163e536f2030d2f662b9",
-        "size": 5559
+        "sha256": "08a9ad2bd3b9254ff7f3eac71223d61cabebf030fba26e667803cef2a1aff55c",
+        "size": 5746
       }
     },
     {
@@ -1167,6 +1167,67 @@
         "path": "dist/teleagent/headroom.zip",
         "sha256": "2e6dc9a92f0e57cfb9399e0c2002fe5d79cd6ee417e726ff193be3fa64abe383",
         "size": 1239
+      }
+    },
+    {
+      "id": "humanize-ppt",
+      "name": "humanize-ppt",
+      "description": "Plan audience-state-transfer (AST) presentation outlines, per-page visual/media decisions, and post-render presentation checkups (演讲体检 / --qa-from) for HTML slides or native .pptx decks. Use before generating a presentation from raw notes, docs, or transcripts, or after rendering when auditing slide deliverability. Do not trigger for simple single-slide styling, direct JSON-to-.pptx conversion (use anbeime-pptx-generator), or general document/PRD writing.",
+      "category": "knowledge",
+      "tags": [
+        "presentation",
+        "ppt",
+        "pptx",
+        "html-slides",
+        "ast",
+        "outline-director",
+        "checkup"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/humanize-ppt",
+        "claude": "~/.claude/skills/humanize-ppt",
+        "portable": "~/.agents/skills/humanize-ppt"
+      },
+      "version": "1.1.2",
+      "license": "MIT",
+      "source": "https://github.com/LearnPrompt/humanize-ppt/tree/ff96752c04ce4902d9a714da9fb72db6c1fb4f4b",
+      "riskLevel": "medium",
+      "path": "skills/humanize-ppt",
+      "detail": {
+        "displayName": "Humanize PPT 演讲导演与体检",
+        "summary": "基于 AST（观众状态转移）把原始资料编排成可上台讲的演示大纲、逐页视觉素材计划与渲染后演讲体检（--qa-from），与下游 HTML/PPTX 渲染器热插拔配合。",
+        "useCases": [
+          "从笔记/文档/转写稿规划演讲型 PPT 大纲",
+          "逐页决定配图、SVG 图表与短视频素材位",
+          "对已渲染的 HTML 幻灯片或原生 .pptx 做演讲体检与修复指令输出"
+        ],
+        "capabilities": [
+          "AST 观众状态转移大纲与讲者意图生成",
+          "逐页媒体决策与独立 presenter-shell.html 基线",
+          "上限 3 轮的 HTML / OOXML PPTX 演讲体检"
+        ],
+        "requirements": [
+          "Python 3 标准库即可运行 brief 与 OOXML 体检（无需外部 API key）",
+          "最终幻灯片渲染交由下游渲染器（如 anbeime-pptx-generator、HTML slides 或 ppt-master）"
+        ],
+        "permissions": [
+          "读取原始材料与待体检的 HTML/PPTX 文件",
+          "在独立运行目录写入大纲契约、体检报告与修复提示词"
+        ],
+        "markdownPath": "details/humanize-ppt.md"
+      },
+      "archive": {
+        "path": "dist/skills/humanize-ppt.zip",
+        "sha256": "47aca3f3a8009c9127ba946f69735dab40a6185cf9cada90cfc7af9cdc979967",
+        "size": 137509
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/humanize-ppt.zip",
+        "sha256": "751142af90f5a1bbd007178644fb36ca44e538aeb9052240590775663473c29e",
+        "size": 136339
       }
     },
     {
@@ -1683,7 +1744,7 @@
     {
       "id": "supermemory",
       "name": "supermemory",
-      "description": "Supermemory is a state-of-the-art memory and context infrastructure for AI agents. Use this skill when building applications that need persistent memory, user personalization, long-term context retention, or semantic search across knowledge bases. It provides Memory API for learned user context, User Profiles for static/dynamic facts, and RAG for semantic search. Perfect for chatbots, assistants, and knowledge-intensive applications.",
+      "description": "Build AI applications with Supermemory persistent memory, user profiles, and RAG semantic search using the Supermemory API and TypeScript/Python SDKs. Use only when integrating, debugging, or explicitly requested to evaluate Supermemory; do not trigger for generic memory or RAG tasks unless Supermemory is requested.",
       "category": "knowledge",
       "tags": [
         "memory",
@@ -1727,13 +1788,13 @@
       },
       "archive": {
         "path": "dist/skills/supermemory.zip",
-        "sha256": "f8bd4df68669b3e3d7986693f96fd500243c61b4b005bd5f3778913eaabee0c0",
-        "size": 32571
+        "sha256": "cee8c723168a6586784414b155d0596bfd49fea54d6c71ac053c94df74fd17ab",
+        "size": 32558
       },
       "teleagentArchive": {
         "path": "dist/teleagent/supermemory.zip",
-        "sha256": "4c589256322ef8eef15149ec826103c7ca1fd9700d95d8278c828d5404246fdf",
-        "size": 32403
+        "sha256": "59ce4b937b3e45293fbd7b5296ae618a59ec3fdf264d1d26c5171ff0bbca9e5e",
+        "size": 32390
       }
     },
     {
@@ -1990,41 +2051,40 @@
         "claude": "~/.claude/skills/web-design-guidelines",
         "portable": "~/.agents/skills/web-design-guidelines"
       },
-      "version": "1.0.1",
+      "version": "1.1.0",
       "license": "MIT",
-      "source": "https://github.com/vercel-labs/agent-skills/tree/7c180d9044c9ae2b442b567aad4e42a28dd5ed62/skills/web-design-guidelines",
-      "riskLevel": "medium",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines",
+      "riskLevel": "low",
       "path": "skills/web-design-guidelines",
       "detail": {
         "displayName": "Web 界面规范审查",
-        "summary": "对照 Vercel Web Interface Guidelines 审查 UI 代码的可访问性、交互与排版；规则源已固定到指定 commit。",
+        "summary": "对照离线内置的固定版本 Vercel Web Interface Guidelines（references/command.md）审查 UI 代码的可访问性、交互与排版。",
         "useCases": [
           "UI 代码评审",
           "可访问性检查",
           "设计规范审计"
         ],
         "capabilities": [
-          "规范对照审查",
+          "离线规范对照审查",
           "file:line 级发现输出"
         ],
         "requirements": [
-          "需要联网获取固定版本的规则文件"
+          "待审查的前端 UI 代码文件"
         ],
         "permissions": [
-          "读取 UI 代码",
-          "从固定 URL 拉取规则"
+          "只读访问 UI 代码与内置规则文件"
         ],
         "markdownPath": "details/web-design-guidelines.md"
       },
       "archive": {
         "path": "dist/skills/web-design-guidelines.zip",
-        "sha256": "46268fd3a0c62abc72e035466cc6a31af18c6315f041f4bf6a2d8397ee649efc",
-        "size": 889
+        "sha256": "ef1031e43b5a26537a0d5c5e6a4062d2894aa61fe2ab9a314064e0233937964d",
+        "size": 5221
       },
       "teleagentArchive": {
         "path": "dist/teleagent/web-design-guidelines.zip",
-        "sha256": "01500924fdff2b85916d3872d988e42410b203c43ed2731cdf688fd1d4fd3815",
-        "size": 845
+        "sha256": "1b93b1e7181aa9b379d836c6e75b0f8cf645c70099526aac08629bdc2d667cf8",
+        "size": 5133
       }
     },
     {

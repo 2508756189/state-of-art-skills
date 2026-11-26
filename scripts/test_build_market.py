@@ -8,6 +8,33 @@ import build_market
 
 
 class BuildMarketTests(unittest.TestCase):
+    def test_humanize_ppt_keeps_portable_frontmatter_and_safety_guards(self):
+        package = Path(__file__).parents[1] / "skills" / "humanize-ppt"
+        skill_path = package / "SKILL.md"
+        meta = build_market.parse_frontmatter(skill_path)
+        body = skill_path.read_text(encoding="utf-8")
+
+        self.assertEqual(meta["name"], "humanize-ppt")
+        self.assertEqual(meta["license"], "MIT")
+        self.assertIn("anbeime-pptx-generator", meta["description"])
+        self.assertIn("--no-beautiful-auto-clone", body)
+        self.assertIn("--skip-install-check", body)
+        self.assertTrue((package / "scripts" / "humanize_ppt.py").exists())
+        self.assertTrue((package / "registry" / "renderer_registry.json").exists())
+        self.assertFalse((package / "docs" / "showcase").exists())
+
+    def test_web_design_guidelines_bundles_pinned_offline_rules(self):
+        package = Path(__file__).parents[1] / "skills" / "web-design-guidelines"
+        command_md = package / "references" / "command.md"
+        skill = (package / "SKILL.md").read_text(encoding="utf-8")
+
+        self.assertTrue(command_md.exists())
+        self.assertIn("Do not fetch rules from the network", skill)
+        self.assertEqual(
+            build_market.sha256_file(command_md),
+            "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+        )
+
     def test_deliver_edge_cases_keeps_feature_scope_and_policy_guards(self):
         package = Path(__file__).parents[1] / "skills" / "deliver-edge-cases"
         skill = (package / "SKILL.md").read_text(encoding="utf-8")
