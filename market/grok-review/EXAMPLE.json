@@ -1,0 +1,24 @@
+{
+  "example": true,
+  "source": "hand-written-example",
+  "notice": "Hand-written example of the report shape. Not produced by the xAI API. Generate a real report with XAI_API_KEY and python scripts/grok_review.py. Do not treat this file as a model review.",
+  "api": "https://api.x.ai/v1/responses",
+  "model": "grok-4.7",
+  "responseId": "",
+  "skillId": "example-skill",
+  "statedLicense": "MIT",
+  "upstream": "https://example.invalid/not-a-real-skill",
+  "review": {
+    "riskLevel": "low",
+    "riskReasons": ["Example only. This sentence was not written by a model."],
+    "externalNetwork": false,
+    "commandExecution": false,
+    "fileWrite": false,
+    "licenseIssues": [],
+    "attributionMissing": false,
+    "summaryEn": "Example English summary of a skill that does not exist.",
+    "summaryZh": "示例中文摘要，对应一个并不存在的技能。",
+    "useCases": ["Show the JSON shape"],
+    "capabilities": ["Structured output fields"]
+  }
+}

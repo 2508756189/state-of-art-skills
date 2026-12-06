@@ -1,0 +1,16 @@
+{
+  "name": "state-of-art-workflow",
+  "version": "0.3.0",
+  "description": "Cross-agent workflow and collaboration skills.",
+  "author": {
+    "name": "2508756189"
+  },
+  "homepage": "https://github.com/2508756189/state-of-art-skills",
+  "repository": "https://github.com/2508756189/state-of-art-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "grok-build",
+    "workflow"
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.2",
-  "generatedAt": "2026-11-26T16:12:11Z",
+  "schemaVersion": "1.3",
+  "generatedAt": "2026-12-06T12:52:30Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -27,6 +27,11 @@
       "id": "workflow",
       "name": "组织协作",
       "description": "多智能体会议、团队协作和复合工作流"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "description": "Grok API 与 Grok Build 技能编写"
     }
   ],
   "skills": [
@@ -441,7 +446,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/codebase-design",
         "claude": "~/.claude/skills/codebase-design",
-        "portable": "~/.agents/skills/codebase-design"
+        "portable": "~/.agents/skills/codebase-design",
+        "grok": "~/.grok/skills/codebase-design"
       },
       "version": "0.1.2",
       "license": "MIT",
@@ -555,7 +561,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/dashmotion",
         "claude": "~/.claude/skills/dashmotion",
-        "portable": "~/.agents/skills/dashmotion"
+        "portable": "~/.agents/skills/dashmotion",
+        "grok": "~/.grok/skills/dashmotion"
       },
       "version": "2.2.5",
       "license": "MIT",
@@ -612,7 +619,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/deliver-acceptance-criteria",
         "claude": "~/.claude/skills/deliver-acceptance-criteria",
-        "portable": "~/.agents/skills/deliver-acceptance-criteria"
+        "portable": "~/.agents/skills/deliver-acceptance-criteria",
+        "grok": "~/.grok/skills/deliver-acceptance-criteria"
       },
       "version": "1.1.1",
       "license": "Apache-2.0",
@@ -669,7 +677,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/deliver-edge-cases",
         "claude": "~/.claude/skills/deliver-edge-cases",
-        "portable": "~/.agents/skills/deliver-edge-cases"
+        "portable": "~/.agents/skills/deliver-edge-cases",
+        "grok": "~/.grok/skills/deliver-edge-cases"
       },
       "version": "2.1.1",
       "license": "Apache-2.0",
@@ -728,7 +737,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/deliver-prd",
         "claude": "~/.claude/skills/deliver-prd",
-        "portable": "~/.agents/skills/deliver-prd"
+        "portable": "~/.agents/skills/deliver-prd",
+        "grok": "~/.grok/skills/deliver-prd"
       },
       "version": "3.1.0",
       "license": "Apache-2.0",
@@ -786,7 +796,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/diagnosing-bugs",
         "claude": "~/.claude/skills/diagnosing-bugs",
-        "portable": "~/.agents/skills/diagnosing-bugs"
+        "portable": "~/.agents/skills/diagnosing-bugs",
+        "grok": "~/.grok/skills/diagnosing-bugs"
       },
       "version": "0.1.4",
       "license": "MIT",
@@ -843,7 +854,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/differential-review",
         "claude": "~/.claude/skills/differential-review",
-        "portable": "~/.agents/skills/differential-review"
+        "portable": "~/.agents/skills/differential-review",
+        "grok": "~/.grok/skills/differential-review"
       },
       "version": "0.1.2",
       "license": "CC-BY-SA-4.0",
@@ -902,7 +914,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/discover-interview-synthesis",
         "claude": "~/.claude/skills/discover-interview-synthesis",
-        "portable": "~/.agents/skills/discover-interview-synthesis"
+        "portable": "~/.agents/skills/discover-interview-synthesis",
+        "grok": "~/.grok/skills/discover-interview-synthesis"
       },
       "version": "2.3.0",
       "license": "Apache-2.0",
@@ -959,7 +972,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/docs-sync-audit",
         "claude": "~/.claude/skills/docs-sync-audit",
-        "portable": "~/.agents/skills/docs-sync-audit"
+        "portable": "~/.agents/skills/docs-sync-audit",
+        "grok": "~/.grok/skills/docs-sync-audit"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -1018,7 +1032,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/domain-modeling",
         "claude": "~/.claude/skills/domain-modeling",
-        "portable": "~/.agents/skills/domain-modeling"
+        "portable": "~/.agents/skills/domain-modeling",
+        "grok": "~/.grok/skills/domain-modeling"
       },
       "version": "0.2.0",
       "license": "MIT",
@@ -1115,6 +1130,122 @@
       }
     },
     {
+      "id": "grok-api-quickstart",
+      "name": "grok-api-quickstart",
+      "description": "Call the xAI Responses API with a current Grok model, including structured JSON output. Use when the user wants to send a prompt to Grok, set XAI_API_KEY, or return JSON that matches a schema.",
+      "category": "grok",
+      "tags": [
+        "grok",
+        "xai",
+        "responses-api",
+        "structured-output"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/grok-api-quickstart",
+        "claude": "~/.claude/skills/grok-api-quickstart",
+        "portable": "~/.agents/skills/grok-api-quickstart",
+        "grok": "~/.grok/skills/grok-api-quickstart"
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-api-quickstart",
+      "riskLevel": "medium",
+      "path": "skills/grok-api-quickstart",
+      "detail": {
+        "displayName": "Grok API quickstart",
+        "summary": "Call the xAI Responses API with grok-4.7, including JSON-schema structured output. Read the key only from XAI_API_KEY.",
+        "useCases": [
+          "Send a prompt to Grok from code",
+          "Return JSON that matches a schema",
+          "Point an OpenAI SDK client at api.x.ai"
+        ],
+        "capabilities": [
+          "Responses API request shape",
+          "Structured output via text.format",
+          "Reading output_text from the response"
+        ],
+        "requirements": [
+          "XAI_API_KEY in the environment",
+          "Network access to api.x.ai"
+        ],
+        "permissions": [
+          "Read the API key from the environment",
+          "Send the user-approved prompt to the xAI API"
+        ],
+        "markdownPath": "details/grok-api-quickstart.md"
+      },
+      "archive": {
+        "path": "dist/skills/grok-api-quickstart.zip",
+        "sha256": "d2a1378939fabd028ac03ef04890fdcf2d8ded5423b8ffbfa3f17d67462c7874",
+        "size": 2780
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/grok-api-quickstart.zip",
+        "sha256": "b1edd010aed8f3d6b6d3f2c0db860e22e35e366f185ffb470ff59d473c107af1",
+        "size": 2700
+      }
+    },
+    {
+      "id": "grok-build-skill-author",
+      "name": "grok-build-skill-author",
+      "description": "Write a SKILL.md and package it as a Grok Build plugin this marketplace can publish. Use when the user wants to add a skill, lay out plugin.json or marketplace.json, or run grok plugin validate.",
+      "category": "grok",
+      "tags": [
+        "grok",
+        "grok-build",
+        "skills",
+        "plugins"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/grok-build-skill-author",
+        "claude": "~/.claude/skills/grok-build-skill-author",
+        "portable": "~/.agents/skills/grok-build-skill-author",
+        "grok": "~/.grok/skills/grok-build-skill-author"
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-build-skill-author",
+      "riskLevel": "low",
+      "path": "skills/grok-build-skill-author",
+      "detail": {
+        "displayName": "Grok Build skill author",
+        "summary": "Write a SKILL.md and package it as a Grok Build plugin that this repository's build script can publish.",
+        "useCases": [
+          "Add a skill to this marketplace",
+          "Lay out plugin.json and marketplace.json",
+          "Run grok plugin validate before publishing"
+        ],
+        "capabilities": [
+          "SKILL.md frontmatter this repo accepts",
+          "Local plugin directory layout",
+          "Marketplace install commands"
+        ],
+        "requirements": [
+          "Grok Build CLI when validating a plugin"
+        ],
+        "permissions": [
+          "Read and write skill files in the repository"
+        ],
+        "markdownPath": "details/grok-build-skill-author.md"
+      },
+      "archive": {
+        "path": "dist/skills/grok-build-skill-author.zip",
+        "sha256": "9505ef585ed480834b302082354bd8d33466ba8ddfc2756f44a51ba18761394b",
+        "size": 2999
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/grok-build-skill-author.zip",
+        "sha256": "707b50eb1f1119e245652382d70464fc9ffe12155adca842c24b2a8bf158c219",
+        "size": 2903
+      }
+    },
+    {
       "id": "headroom",
       "name": "headroom",
       "description": "Manage context pressure and workspace headroom for long agent runs. Use when a task is getting context-heavy, when summaries are stale or oversized, when many files/logs/search results compete for attention, or when the user asks to keep an agent run efficient without losing important state.",
@@ -1189,7 +1320,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/humanize-ppt",
         "claude": "~/.claude/skills/humanize-ppt",
-        "portable": "~/.agents/skills/humanize-ppt"
+        "portable": "~/.agents/skills/humanize-ppt",
+        "grok": "~/.grok/skills/humanize-ppt"
       },
       "version": "1.1.2",
       "license": "MIT",
@@ -1302,7 +1434,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/mcp-builder",
         "claude": "~/.claude/skills/mcp-builder",
-        "portable": "~/.agents/skills/mcp-builder"
+        "portable": "~/.agents/skills/mcp-builder",
+        "grok": "~/.grok/skills/mcp-builder"
       },
       "version": "0.1.0",
       "license": "Apache-2.0",
@@ -1359,7 +1492,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/mcp-implementation-security-review",
         "claude": "~/.claude/skills/mcp-implementation-security-review",
-        "portable": "~/.agents/skills/mcp-implementation-security-review"
+        "portable": "~/.agents/skills/mcp-implementation-security-review",
+        "grok": "~/.grok/skills/mcp-implementation-security-review"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -1417,7 +1551,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/mcp-release-qa",
         "claude": "~/.claude/skills/mcp-release-qa",
-        "portable": "~/.agents/skills/mcp-release-qa"
+        "portable": "~/.agents/skills/mcp-release-qa",
+        "grok": "~/.grok/skills/mcp-release-qa"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -1475,7 +1610,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/mcp-security-audit",
         "claude": "~/.claude/skills/mcp-security-audit",
-        "portable": "~/.agents/skills/mcp-security-audit"
+        "portable": "~/.agents/skills/mcp-security-audit",
+        "grok": "~/.grok/skills/mcp-security-audit"
       },
       "version": "0.1.3",
       "license": "MIT",
@@ -1531,7 +1667,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/react-best-practices",
         "claude": "~/.claude/skills/react-best-practices",
-        "portable": "~/.agents/skills/react-best-practices"
+        "portable": "~/.agents/skills/react-best-practices",
+        "grok": "~/.grok/skills/react-best-practices"
       },
       "version": "1.0.0",
       "license": "MIT",
@@ -1588,7 +1725,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/resolving-merge-conflicts",
         "claude": "~/.claude/skills/resolving-merge-conflicts",
-        "portable": "~/.agents/skills/resolving-merge-conflicts"
+        "portable": "~/.agents/skills/resolving-merge-conflicts",
+        "grok": "~/.grok/skills/resolving-merge-conflicts"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -1645,7 +1783,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/security-best-practices",
         "claude": "~/.claude/skills/security-best-practices",
-        "portable": "~/.agents/skills/security-best-practices"
+        "portable": "~/.agents/skills/security-best-practices",
+        "grok": "~/.grok/skills/security-best-practices"
       },
       "version": "0.1.0",
       "license": "Apache-2.0",
@@ -1700,7 +1839,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/skill-creator",
         "claude": "~/.claude/skills/skill-creator",
-        "portable": "~/.agents/skills/skill-creator"
+        "portable": "~/.agents/skills/skill-creator",
+        "grok": "~/.grok/skills/skill-creator"
       },
       "version": "0.1.0",
       "license": "Apache-2.0",
@@ -1757,7 +1897,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/supermemory",
         "claude": "~/.claude/skills/supermemory",
-        "portable": "~/.agents/skills/supermemory"
+        "portable": "~/.agents/skills/supermemory",
+        "grok": "~/.grok/skills/supermemory"
       },
       "version": "0.1.3",
       "license": "MIT",
@@ -1815,7 +1956,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/taste-skill",
         "claude": "~/.claude/skills/taste-skill",
-        "portable": "~/.agents/skills/taste-skill"
+        "portable": "~/.agents/skills/taste-skill",
+        "grok": "~/.grok/skills/taste-skill"
       },
       "version": "1.0.1",
       "license": "MIT",
@@ -1874,7 +2016,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/test-driven-development",
         "claude": "~/.claude/skills/test-driven-development",
-        "portable": "~/.agents/skills/test-driven-development"
+        "portable": "~/.agents/skills/test-driven-development",
+        "grok": "~/.grok/skills/test-driven-development"
       },
       "version": "7.0.1",
       "license": "MIT",
@@ -1932,7 +2075,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/test-gap-audit",
         "claude": "~/.claude/skills/test-gap-audit",
-        "portable": "~/.agents/skills/test-gap-audit"
+        "portable": "~/.agents/skills/test-gap-audit",
+        "grok": "~/.grok/skills/test-gap-audit"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -1990,7 +2134,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/unit-test-vue-pinia",
         "claude": "~/.claude/skills/unit-test-vue-pinia",
-        "portable": "~/.agents/skills/unit-test-vue-pinia"
+        "portable": "~/.agents/skills/unit-test-vue-pinia",
+        "grok": "~/.grok/skills/unit-test-vue-pinia"
       },
       "version": "0.1.0",
       "license": "MIT",
@@ -2049,7 +2194,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/web-design-guidelines",
         "claude": "~/.claude/skills/web-design-guidelines",
-        "portable": "~/.agents/skills/web-design-guidelines"
+        "portable": "~/.agents/skills/web-design-guidelines",
+        "grok": "~/.grok/skills/web-design-guidelines"
       },
       "version": "1.1.0",
       "license": "MIT",
@@ -2103,7 +2249,8 @@
       "installTargets": {
         "codex": "~/.codex/skills/webapp-testing",
         "claude": "~/.claude/skills/webapp-testing",
-        "portable": "~/.agents/skills/webapp-testing"
+        "portable": "~/.agents/skills/webapp-testing",
+        "grok": "~/.grok/skills/webapp-testing"
       },
       "version": "0.1.0",
       "license": "Apache-2.0",

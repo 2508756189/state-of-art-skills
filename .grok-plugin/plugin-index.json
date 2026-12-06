@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "plugins": {
+    "state-of-art-design": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "dashmotion",
+            "description": "Create dark-themed animated/interactive technical diagrams as self-contained HTML+SVG (flowing connectors, traveling do…"
+          },
+          {
+            "name": "design-taste-frontend",
+            "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. Infer design direction from the brief; prefer ex…"
+          },
+          {
+            "name": "web-design-guidelines",
+            "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit…"
+          }
+        ]
+      }
+    },
+    "state-of-art-engineering": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "codebase-design",
+            "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find d…"
+          },
+          {
+            "name": "diagnosing-bugs",
+            "description": "Use for a hard-to-isolate code defect or performance regression that needs a reproducible signal, hypothesis testing, b…"
+          },
+          {
+            "name": "differential-review",
+            "description": "Security-focused differential review of a PR/commit/diff: blast radius, regression risk, test coverage of modified code…"
+          },
+          {
+            "name": "domain-modeling",
+            "description": "Build and sharpen a project's domain model. Use when discussing codebase or domain terminology, defining a ubiquitous l…"
+          },
+          {
+            "name": "mcp-builder",
+            "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external service…"
+          },
+          {
+            "name": "mcp-implementation-security-review",
+            "description": "Review the implementation source code of MCP (Model Context Protocol) servers, clients, and tool handlers against a sec…"
+          },
+          {
+            "name": "mcp-release-qa",
+            "description": "Verify an MCP server before release by exercising a real protocol session, comparing runtime capabilities with source a…"
+          },
+          {
+            "name": "mcp-security-audit",
+            "description": "Audit MCP client and server configuration files for exposed credentials, unsafe shell launchers, unpinned package runne…"
+          },
+          {
+            "name": "resolving-merge-conflicts",
+            "description": "Use when you need to resolve an in-progress git merge/rebase conflict."
+          },
+          {
+            "name": "security-best-practices",
+            "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the…"
+          },
+          {
+            "name": "test-driven-development",
+            "description": "Use only when the user explicitly asks for TDD / test-first / red-green-refactor, or the project already follows TDD. D…"
+          },
+          {
+            "name": "test-gap-audit",
+            "description": "Run a read-only audit for missing, weak, stale, or mis-scoped test coverage. If the user does not name a scope, audit t…"
+          },
+          {
+            "name": "unit-test-vue-pinia",
+            "description": "Write and review focused unit tests for Vue 3, TypeScript, Vitest, and Pinia codebases, using behavior-first assertions…"
+          },
+          {
+            "name": "vercel-react-best-practices",
+            "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing,…"
+          },
+          {
+            "name": "webapp-testing",
+            "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functiona…"
+          }
+        ]
+      }
+    },
+    "state-of-art-grok": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "grok-api-quickstart",
+            "description": "Call the xAI Responses API with a current Grok model, including structured JSON output. Use when the user wants to send…"
+          },
+          {
+            "name": "grok-build-skill-author",
+            "description": "Write a SKILL.md and package it as a Grok Build plugin this marketplace can publish. Use when the user wants to add a s…"
+          }
+        ]
+      }
+    },
+    "state-of-art-knowledge": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "humanize-ppt",
+            "description": "Plan audience-state-transfer (AST) presentation outlines, per-page visual/media decisions, and post-render presentation…"
+          },
+          {
+            "name": "supermemory",
+            "description": "Build AI applications with Supermemory persistent memory, user profiles, and RAG semantic search using the Supermemory…"
+          }
+        ]
+      }
+    },
+    "state-of-art-product": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "deliver-acceptance-criteria",
+            "description": "Generates structured Given/When/Then acceptance criteria for a user story or feature slice, covering the happy path, ke…"
+          },
+          {
+            "name": "deliver-edge-cases",
+            "description": "Documents edge cases, error states, boundary conditions, race conditions, and recovery paths for a feature - the system…"
+          },
+          {
+            "name": "deliver-prd",
+            "description": "Creates a comprehensive Product Requirements Document that aligns stakeholders on what to build, why, and how success w…"
+          },
+          {
+            "name": "discover-interview-synthesis",
+            "description": "Synthesizes user research interviews into actionable insights, patterns, and recommendations. Use after conducting user…"
+          },
+          {
+            "name": "docs-sync-audit",
+            "description": "Run a read-only documentation drift audit for a feature, PR, branch, release, API, configuration change, workflow, CLI,…"
+          }
+        ]
+      }
+    },
+    "state-of-art-workflow": {
+      "version": "0.3.0",
+      "components": {
+        "skills": [
+          {
+            "name": "skill-creator",
+            "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a s…"
+          }
+        ]
+      }
+    }
+  }
+}

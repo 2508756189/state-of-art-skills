@@ -1,0 +1,123 @@
+{
+  "name": "state-of-art-skills",
+  "description": "Reviewed agent skills for Grok Build, grouped by category. Per-skill licenses are in ATTRIBUTIONS.md.",
+  "owner": {
+    "name": "2508756189"
+  },
+  "plugins": [
+    {
+      "name": "state-of-art-design",
+      "description": "Interface design, diagrams, and frontend taste skills.",
+      "category": "design",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "design"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-design"
+      }
+    },
+    {
+      "name": "state-of-art-engineering",
+      "description": "Code development, review, testing, and engineering workflow skills.",
+      "category": "development",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "engineering"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-engineering"
+      }
+    },
+    {
+      "name": "state-of-art-grok",
+      "description": "Original skills for the xAI Grok API and for authoring Grok Build skills.",
+      "category": "development",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "grok"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-grok"
+      }
+    },
+    {
+      "name": "state-of-art-knowledge",
+      "description": "Documentation, presentation, and knowledge-capture skills.",
+      "category": "knowledge",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "knowledge"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-knowledge"
+      }
+    },
+    {
+      "name": "state-of-art-product",
+      "description": "PRDs, acceptance criteria, research, and product discovery skills.",
+      "category": "productivity",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "product"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-product"
+      }
+    },
+    {
+      "name": "state-of-art-workflow",
+      "description": "Cross-agent workflow and collaboration skills.",
+      "category": "workflow",
+      "version": "0.3.0",
+      "author": {
+        "name": "2508756189"
+      },
+      "homepage": "https://github.com/2508756189/state-of-art-skills",
+      "keywords": [
+        "agent-skills",
+        "grok-build",
+        "workflow"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./plugins/state-of-art-workflow"
+      }
+    }
+  ]
+}
