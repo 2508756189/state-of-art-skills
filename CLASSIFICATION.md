@@ -12,6 +12,7 @@ Use this file before syncing skills into a runtime.
 - `anbeime-pptx-generator`
 - `anbeime-web-design-analyzer`
 - `compound`
+- `design-spacing-rhythm`
 - `differential-review`
 - `ecc`
 - `headroom`
@@ -51,6 +52,7 @@ Use this file before syncing skills into a runtime.
 - `resolving-merge-conflicts` was removed upstream in `mattpocock/skills@daa01d8aa6`; retained locally as a self-contained vendored MIT skill.
 - `skill-creator` overlaps with the Claude Code official plugin of the same name; prefer the plugin inside Claude Code and use this copy for portable runtimes.
 - `diagnosing-bugs` keeps a local HITL/redaction overlay; the source citation in `SKILL.md` must match the `categories.json` pin. The pin moved to `f3fc5632` for the upstream Phase 5 mutation-proof step (diff a forced mutation against a pristine copy before trusting the red). The em-dash sweep (`32165827`) stays unmerged because the overlay's phase ordering and `CONTEXT.md` wording are intentional.
-- `supermemory` follows upstream v4 SDK semantics at `f355dc8039` (profile `q`, search threshold default `0.6`, agent tools/middleware, document/memory deletion). Its trigger description was tightened so it only activates when Supermemory is explicitly requested, matching the local optional-service and secret-handling overlay; `documentDelete`/`memoryForget` are destructive and must stay user-authorized.
+- `supermemory` updated to upstream v5 SDK/API semantics at `df8f44b736` (Apache-2.0, namespace-scoped endpoints, typed `filter`, `searchMode: "chunks"`, `@supermemory/tools` 3.x; v3/v4 scheduled shutdown December 31, 2026). Its trigger description stays tightened so it only activates when Supermemory is explicitly requested, matching the local optional-service and secret-handling overlay; `documents.delete`, `memories.forget`, `memories.forgetMatching`, `namespaces.delete`, and `npx supermemory@latest migrate` stay user-authorized.
+- `design-spacing-rhythm` is imported from `buidangminh23/spacing-skill@813e8c96df04` (`v2.20.3`, MIT, `skills/spacing-skill`). Local curation removes the maintainer-only `docs/LEARNINGS.md` write-back standing instruction, keeps `references/field-learnings.md` strictly opt-in, and scopes triggers to UI/layout spacing, alignment, and document layout work without overriding `.docx`/`.pptx` generators.
 - `differential-review` is pinned to `14e5a107` for the upstream namespacing fix: the adversarial-modeler subagent must be dispatched as `differential-review:adversarial-modeler` and passed as `subagent_type`.
 

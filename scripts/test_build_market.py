@@ -46,6 +46,22 @@ class BuildMarketTests(unittest.TestCase):
         self.assertTrue(any(item.get("expect") == "no-trigger" and item.get("near_miss_of") == "deliver-acceptance-criteria" for item in fixtures["queries"]))
         self.assertEqual(list((package / "scripts").glob("*")) if (package / "scripts").exists() else [], [])
 
+    def test_supermemory_v5_and_design_spacing_rhythm_guards(self):
+        sm_dir = Path(__file__).parents[1] / "skills" / "supermemory"
+        sm_skill = (sm_dir / "SKILL.md").read_text(encoding="utf-8")
+        sm_meta = build_market.parse_frontmatter(sm_dir / "SKILL.md")
+        self.assertEqual(sm_meta["name"], "supermemory")
+        self.assertIn("Supermemory v5", sm_skill)
+        self.assertIn("explicit user confirmation", sm_skill)
+        self.assertTrue((sm_dir / "references" / "sdk-integrations.md").exists())
+
+        sp_dir = Path(__file__).parents[1] / "skills" / "design-spacing-rhythm"
+        sp_skill = (sp_dir / "SKILL.md").read_text(encoding="utf-8")
+        sp_meta = build_market.parse_frontmatter(sp_dir / "SKILL.md")
+        self.assertEqual(sp_meta["name"], "design-spacing-rhythm")
+        self.assertNotIn("Maintainer standing instruction", sp_skill)
+        self.assertTrue((sp_dir / "references" / "responsive-accessibility.md").exists())
+
     def test_registry_preserves_multiline_skill_descriptions(self):
         for style, expected in [
             ("|", "First line.\nSecond line.\n"),

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-11-26T16:12:11Z",
+  "generatedAt": "2026-12-07T02:16:06Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -767,6 +767,64 @@
         "path": "dist/teleagent/deliver-prd.zip",
         "sha256": "65379f414efdc3b03a2c218062ab16b53e634bb27a5ff3576f7bbf5d2a274f76",
         "size": 26138
+      }
+    },
+    {
+      "id": "design-spacing-rhythm",
+      "name": "design-spacing-rhythm",
+      "description": "Apply a coherent spacing scale, vertical rhythm, proximity hierarchy, optical alignment, and WCAG reflow/target floors to UI layouts, CSS/design tokens, and long-form document layouts. Use when building, reviewing, or fixing UI/layout spacing, alignment, responsive density, or document typography spacing; do not auto-trigger on non-UI backend code or override existing docx/pptx workflows.\n",
+      "category": "design",
+      "tags": [
+        "spacing",
+        "layout",
+        "alignment",
+        "typography",
+        "accessibility",
+        "css"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/design-spacing-rhythm",
+        "claude": "~/.claude/skills/design-spacing-rhythm",
+        "portable": "~/.agents/skills/design-spacing-rhythm"
+      },
+      "version": "2.20.3",
+      "license": "MIT",
+      "source": "https://github.com/buidangminh23/spacing-skill/tree/813e8c96df04e85c6760f2c0f6c5bdca3920b930/skills/spacing-skill",
+      "riskLevel": "low",
+      "path": "skills/design-spacing-rhythm",
+      "detail": {
+        "displayName": "界面间距与对齐节奏",
+        "summary": "基于单一步长比例尺、三项密度旋钮、接近性层级、光学对齐与 WCAG 可访问性底线规范界面与长文档间距。",
+        "useCases": [
+          "前端页面与组件间距重构",
+          "设计令牌与响应式密度调整",
+          "光学对齐与 WCAG 触控/重排核查"
+        ],
+        "capabilities": [
+          "单比例尺与接近性层级",
+          "CSS 变量与框架实现规范",
+          "光学对齐与无障碍底线检查"
+        ],
+        "requirements": [
+          "需要构建或审查界面布局、样式令牌或排版间距的任务"
+        ],
+        "permissions": [
+          "读取与修改目标界面样式或布局文件"
+        ],
+        "markdownPath": "details/design-spacing-rhythm.md"
+      },
+      "archive": {
+        "path": "dist/skills/design-spacing-rhythm.zip",
+        "sha256": "842611bd222f3f16246844f60d8bf7a97a8f905372e8f7ac1487fb092c69b079",
+        "size": 48779
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/design-spacing-rhythm.zip",
+        "sha256": "0b0c2546d6b46a5e4ead5860b1760603992dab2d294d781f204be3017c68a38f",
+        "size": 48383
       }
     },
     {
@@ -1744,7 +1802,7 @@
     {
       "id": "supermemory",
       "name": "supermemory",
-      "description": "Build AI applications with Supermemory persistent memory, user profiles, and RAG semantic search using the Supermemory API and TypeScript/Python SDKs. Use only when integrating, debugging, or explicitly requested to evaluate Supermemory; do not trigger for generic memory or RAG tasks unless Supermemory is requested.",
+      "description": "Build AI applications with Supermemory v5 persistent memory, user profiles, and RAG semantic search using the Supermemory v5 API, TypeScript/Python SDKs, and @supermemory/tools. Use only when integrating, debugging, or explicitly requested to evaluate Supermemory; do not trigger for generic memory or RAG tasks unless Supermemory is requested.",
       "category": "knowledge",
       "tags": [
         "memory",
@@ -1759,14 +1817,14 @@
         "claude": "~/.claude/skills/supermemory",
         "portable": "~/.agents/skills/supermemory"
       },
-      "version": "0.1.3",
-      "license": "MIT",
-      "source": "https://github.com/supermemoryai/supermemory/tree/f355dc80396ff8e5fccc36b774ddd22b0e19cd05/skills/supermemory",
+      "version": "0.2.0",
+      "license": "Apache-2.0",
+      "source": "https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory",
       "riskLevel": "medium",
       "path": "skills/supermemory",
       "detail": {
         "displayName": "长期记忆与知识检索",
-        "summary": "沉淀项目事实、决策和知识片段，并在后续任务中检索复用。",
+        "summary": "基于 Supermemory v5 命名空间 API 与 SDK 沉淀文档、用户画像和长期记忆，并在后续任务中检索复用。",
         "useCases": [
           "项目记忆",
           "决策追踪",
@@ -1788,13 +1846,13 @@
       },
       "archive": {
         "path": "dist/skills/supermemory.zip",
-        "sha256": "cee8c723168a6586784414b155d0596bfd49fea54d6c71ac053c94df74fd17ab",
-        "size": 32558
+        "sha256": "22a9455859cf617af99184338940079da81ef494c5b4028cdcc66aa740aca373",
+        "size": 49095
       },
       "teleagentArchive": {
         "path": "dist/teleagent/supermemory.zip",
-        "sha256": "59ce4b937b3e45293fbd7b5296ae618a59ec3fdf264d1d26c5171ff0bbca9e5e",
-        "size": 32390
+        "sha256": "88e0c93c8e459841ebd0d33f535780c100a3e1d679b3929855cae97278267e8a",
+        "size": 48903
       }
     },
     {
