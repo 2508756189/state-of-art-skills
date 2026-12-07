@@ -17,6 +17,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | deliver-acceptance-criteria | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/deliver-acceptance-criteria | state-of-art-product |
 | deliver-edge-cases | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/e843dfc98f161d0d48f3b3810439f397c9648ceb/skills/deliver-edge-cases | state-of-art-product |
 | deliver-prd | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/9b920db418c5bf641edea9afb4915a286e1d42ea/skills/deliver-prd | state-of-art-product |
+| design-spacing-rhythm | MIT | https://github.com/buidangminh23/spacing-skill/tree/813e8c96df04e85c6760f2c0f6c5bdca3920b930/skills/spacing-skill | state-of-art-design |
 | diagnosing-bugs | MIT | https://github.com/mattpocock/skills/tree/f3fc5632f401156837ee3872f14fe33ccf1024ea/skills/engineering/diagnosing-bugs | state-of-art-engineering |
 | differential-review | CC-BY-SA-4.0 | https://github.com/trailofbits/skills/tree/14e5a1070020c5d101e8362756f3201fb677b467/plugins/differential-review/skills/differential-review | state-of-art-engineering |
 | discover-interview-synthesis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/discover-interview-synthesis | state-of-art-product |
@@ -33,7 +34,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | resolving-merge-conflicts | MIT | https://github.com/mattpocock/skills/tree/ed37663cc5fbef691ddfecd080dff42f7e7e350d/skills/engineering/resolving-merge-conflicts | state-of-art-engineering |
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |
-| supermemory | MIT | https://github.com/supermemoryai/supermemory/tree/f355dc80396ff8e5fccc36b774ddd22b0e19cd05/skills/supermemory | state-of-art-knowledge |
+| supermemory | Apache-2.0 | https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory | state-of-art-knowledge |
 | taste-skill | MIT | https://github.com/leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/taste-skill | state-of-art-design |
 | test-driven-development | MIT | https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development | state-of-art-engineering |
 | test-gap-audit | MIT | https://github.com/github/awesome-copilot/tree/f32d7c320d/skills/test-gap-audit | state-of-art-engineering |

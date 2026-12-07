@@ -10,6 +10,10 @@
             "description": "Create dark-themed animated/interactive technical diagrams as self-contained HTML+SVG (flowing connectors, traveling do…"
           },
           {
+            "name": "design-spacing-rhythm",
+            "description": "Apply a coherent spacing scale, vertical rhythm, proximity hierarchy, optical alignment, and WCAG reflow/target floors…"
+          },
+          {
             "name": "design-taste-frontend",
             "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. Infer design direction from the brief; prefer ex…"
           },
@@ -112,7 +116,7 @@
           },
           {
             "name": "supermemory",
-            "description": "Build AI applications with Supermemory persistent memory, user profiles, and RAG semantic search using the Supermemory…"
+            "description": "Build AI applications with Supermemory v5 persistent memory, user profiles, and RAG semantic search using the Supermemo…"
           }
         ]
       }

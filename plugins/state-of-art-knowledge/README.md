@@ -11,9 +11,9 @@ grok plugin marketplace add 2508756189/state-of-art-skills
 grok plugin install state-of-art-knowledge --trust
 ```
 
-Combined SPDX expression: `MIT`. Per-skill terms are in the marketplace `ATTRIBUTIONS.md`.
+Combined SPDX expression: `Apache-2.0 AND MIT`. Per-skill terms are in the marketplace `ATTRIBUTIONS.md`.
 
 Skills:
 
 - `humanize-ppt` (MIT)
-- `supermemory` (MIT)
+- `supermemory` (Apache-2.0)

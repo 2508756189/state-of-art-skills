@@ -16,5 +16,6 @@ Combined SPDX expression: `MIT`. Per-skill terms are in the marketplace `ATTRIBU
 Skills:
 
 - `dashmotion` (MIT)
+- `design-spacing-rhythm` (MIT)
 - `taste-skill` (MIT)
 - `web-design-guidelines` (MIT)
