@@ -24,6 +24,11 @@
       "id": "workflow",
       "name": "组织协作",
       "description": "多智能体会议、团队协作和复合工作流"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "description": "Grok API 与 Grok Build 技能编写"
     }
   ],
   "skills": {
@@ -673,6 +678,40 @@
           "读取原始材料与待体检的 HTML/PPTX 文件",
           "在独立运行目录写入大纲契约、体检报告与修复提示词"
         ]
+      }
+    },
+    "grok-api-quickstart": {
+      "category": "grok",
+      "tags": ["grok", "xai", "responses-api", "structured-output"],
+      "runtime": ["portable"],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "medium",
+      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-api-quickstart",
+      "detail": {
+        "displayName": "Grok API quickstart",
+        "summary": "Call the xAI Responses API with grok-4.7, including JSON-schema structured output. Read the key only from XAI_API_KEY.",
+        "useCases": ["Send a prompt to Grok from code", "Return JSON that matches a schema", "Point an OpenAI SDK client at api.x.ai"],
+        "capabilities": ["Responses API request shape", "Structured output via text.format", "Reading output_text from the response"],
+        "requirements": ["XAI_API_KEY in the environment", "Network access to api.x.ai"],
+        "permissions": ["Read the API key from the environment", "Send the user-approved prompt to the xAI API"]
+      }
+    },
+    "grok-build-skill-author": {
+      "category": "grok",
+      "tags": ["grok", "grok-build", "skills", "plugins"],
+      "runtime": ["portable"],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "low",
+      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-build-skill-author",
+      "detail": {
+        "displayName": "Grok Build skill author",
+        "summary": "Write a SKILL.md and package it as a Grok Build plugin that this repository's build script can publish.",
+        "useCases": ["Add a skill to this marketplace", "Lay out plugin.json and marketplace.json", "Run grok plugin validate before publishing"],
+        "capabilities": ["SKILL.md frontmatter this repo accepts", "Local plugin directory layout", "Marketplace install commands"],
+        "requirements": ["Grok Build CLI when validating a plugin"],
+        "permissions": ["Read and write skill files in the repository"]
       }
     },
     "design-spacing-rhythm": {

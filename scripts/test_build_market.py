@@ -177,11 +177,12 @@ class BuildMarketTests(unittest.TestCase):
             registry = build_market.build_market(root, write=True)
             item = registry["skills"][0]
 
-            self.assertEqual(registry["schemaVersion"], "1.2")
+            self.assertEqual(registry["schemaVersion"], "1.3")
             self.assertEqual(item["id"], "codex-review")
             self.assertEqual(item["category"], "engineering")
             self.assertEqual(item["installTargets"]["codex"], "~/.codex/skills/codex-review")
             self.assertEqual(item["installTargets"]["claude"], "~/.claude/skills/codex-review")
+            self.assertEqual(item["installTargets"]["grok"], "~/.grok/skills/codex-review")
             self.assertTrue(item["archive"]["sha256"])
             self.assertTrue((root / item["archive"]["path"]).exists())
             self.assertEqual(item["detail"]["markdownPath"], "details/codex-review.md")
@@ -473,6 +474,70 @@ class BuildMarketTests(unittest.TestCase):
             teleagent_path.write_bytes(b"tampered")
             with self.assertRaisesRegex(build_market.MarketError, "teleagent archive"):
                 build_market.validate_existing_artifacts(root)
+
+    def test_grok_marketplace_publishes_only_explicit_licenses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for skill_id, license_line in (
+                ("reviewed-skill", "license: MIT\n"),
+                ("shared-skill", "license: CC-BY-SA-4.0\n"),
+                ("unlicensed-skill", ""),
+            ):
+                skill_dir = root / "skills" / skill_id
+                skill_dir.mkdir(parents=True)
+                (skill_dir / "SKILL.md").write_text(
+                    "---\n"
+                    f"name: {skill_id}\n"
+                    "description: A fixture skill.\n"
+                    f"{license_line}"
+                    "---\n\n"
+                    "# Fixture\n",
+                    encoding="utf-8",
+                )
+            (root / "market").mkdir()
+            (root / "market" / "categories.json").write_text(
+                json.dumps(
+                    {
+                        "categories": [
+                            {"id": "engineering", "name": "Engineering", "description": "Build"}
+                        ],
+                        "skills": {
+                            "reviewed-skill": {"category": "engineering", "license": "MIT"},
+                            "shared-skill": {"category": "engineering", "license": "CC-BY-SA-4.0"},
+                            "unlicensed-skill": {"category": "engineering"},
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            registry = build_market.build_market(root, write=True)
+            build_market.validate_grok_marketplace(root, registry)
+            build_market.validate_registry_metadata(root, registry)
+
+            marketplace = json.loads((root / ".grok-plugin" / "marketplace.json").read_text(encoding="utf-8"))
+            self.assertEqual([item["name"] for item in marketplace["plugins"]], ["state-of-art-engineering"])
+            self.assertEqual(
+                marketplace["plugins"][0]["source"],
+                {"type": "local", "path": "./plugins/state-of-art-engineering"},
+            )
+            plugin_skills = root / "plugins" / "state-of-art-engineering" / "skills"
+            self.assertTrue((plugin_skills / "reviewed-skill" / "SKILL.md").is_file())
+            self.assertTrue((plugin_skills / "shared-skill" / "SKILL.md").is_file())
+            self.assertFalse((plugin_skills / "unlicensed-skill").exists())
+            by_id = {item["id"]: item for item in registry["skills"]}
+            self.assertNotIn("grok", by_id["unlicensed-skill"]["installTargets"])
+            self.assertEqual(by_id["reviewed-skill"]["installTargets"]["grok"], "~/.grok/skills/reviewed-skill")
+            index = json.loads((root / ".grok-plugin" / "plugin-index.json").read_text(encoding="utf-8"))
+            names = [item["name"] for item in index["plugins"]["state-of-art-engineering"]["components"]["skills"]]
+            self.assertEqual(names, ["reviewed-skill", "shared-skill"])
+            attributions = (root / "ATTRIBUTIONS.md").read_text(encoding="utf-8")
+            self.assertIn("unlicensed-skill", attributions)
+            self.assertIn("CC-BY-SA-4.0", attributions)
+
+            (root / ".grok-plugin" / "marketplace.json").write_text("{}\n", encoding="utf-8")
+            with self.assertRaisesRegex(build_market.MarketError, "Grok marketplace output is stale"):
+                build_market.validate_grok_marketplace(root, registry)
 
 
 if __name__ == "__main__":

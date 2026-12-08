@@ -1,0 +1,16 @@
+{
+  "name": "state-of-art-product",
+  "version": "0.3.0",
+  "description": "PRDs, acceptance criteria, research, and product discovery skills.",
+  "author": {
+    "name": "2508756189"
+  },
+  "homepage": "https://github.com/2508756189/state-of-art-skills",
+  "repository": "https://github.com/2508756189/state-of-art-skills",
+  "license": "Apache-2.0 AND MIT",
+  "keywords": [
+    "agent-skills",
+    "grok-build",
+    "product"
+  ]
+}

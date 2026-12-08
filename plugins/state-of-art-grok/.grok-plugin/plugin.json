@@ -1,0 +1,16 @@
+{
+  "name": "state-of-art-grok",
+  "version": "0.3.0",
+  "description": "Original skills for the xAI Grok API and for authoring Grok Build skills.",
+  "author": {
+    "name": "2508756189"
+  },
+  "homepage": "https://github.com/2508756189/state-of-art-skills",
+  "repository": "https://github.com/2508756189/state-of-art-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "grok-build",
+    "grok"
+  ]
+}
