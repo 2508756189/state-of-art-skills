@@ -138,6 +138,10 @@
             "description": "Creates a comprehensive Product Requirements Document that aligns stakeholders on what to build, why, and how success w…"
           },
           {
+            "name": "discover-competitive-analysis",
+            "description": "Creates a structured competitive analysis comparing features, pricing, and positioning across 3-5 direct and indirect c…"
+          },
+          {
             "name": "discover-interview-synthesis",
             "description": "Synthesizes user research interviews into actionable insights, patterns, and recommendations. Use after conducting user…"
           },

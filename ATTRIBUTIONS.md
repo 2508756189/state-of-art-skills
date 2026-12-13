@@ -16,12 +16,13 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | dashmotion | MIT | https://github.com/csthink/dashmotion/tree/ae2fe4f28c60caa53da8b15fa3537f4ea576f4ad | state-of-art-design |
 | deliver-acceptance-criteria | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/deliver-acceptance-criteria | state-of-art-product |
 | deliver-edge-cases | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/e843dfc98f161d0d48f3b3810439f397c9648ceb/skills/deliver-edge-cases | state-of-art-product |
-| deliver-prd | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/9b920db418c5bf641edea9afb4915a286e1d42ea/skills/deliver-prd | state-of-art-product |
+| deliver-prd | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/deliver-prd | state-of-art-product |
 | design-spacing-rhythm | MIT | https://github.com/buidangminh23/spacing-skill/tree/813e8c96df04e85c6760f2c0f6c5bdca3920b930/skills/spacing-skill | state-of-art-design |
 | diagnosing-bugs | MIT | https://github.com/mattpocock/skills/tree/f3fc5632f401156837ee3872f14fe33ccf1024ea/skills/engineering/diagnosing-bugs | state-of-art-engineering |
 | differential-review | CC-BY-SA-4.0 | https://github.com/trailofbits/skills/tree/14e5a1070020c5d101e8362756f3201fb677b467/plugins/differential-review/skills/differential-review | state-of-art-engineering |
+| discover-competitive-analysis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/discover-competitive-analysis | state-of-art-product |
 | discover-interview-synthesis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/discover-interview-synthesis | state-of-art-product |
-| docs-sync-audit | MIT | https://github.com/github/awesome-copilot/tree/1f5644080a525d26a2e24f61a7609fb9b261c21a/skills/docs-sync-audit | state-of-art-product |
+| docs-sync-audit | MIT | https://github.com/github/awesome-copilot/tree/661f6a79af554bc8dde726805b757a35b3a6224a/skills/docs-sync-audit | state-of-art-product |
 | domain-modeling | MIT | https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling | state-of-art-engineering |
 | grok-api-quickstart | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-api-quickstart | state-of-art-grok |
 | grok-build-skill-author | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-build-skill-author | state-of-art-grok |
@@ -30,7 +31,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | mcp-implementation-security-review | MIT | https://github.com/github/awesome-copilot/tree/406c31f848e641e9ccb33277cb03b51b015c27c7/skills/mcp-implementation-security-review | state-of-art-engineering |
 | mcp-release-qa | MIT | https://github.com/github/awesome-copilot/tree/60dcb901abbd87609d93d6281f1916c22b8bbd8c/skills/mcp-release-qa | state-of-art-engineering |
 | mcp-security-audit | MIT | https://github.com/github/awesome-copilot/tree/e95bd8c4ba65454121f86a7ad0d3ed17ab0bcf37/skills/mcp-security-audit | state-of-art-engineering |
-| react-best-practices | MIT | https://github.com/vercel-labs/agent-skills/tree/7c180d9044c9ae2b442b567aad4e42a28dd5ed62/skills/react-best-practices | state-of-art-engineering |
+| react-best-practices | MIT | https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices | state-of-art-engineering |
 | resolving-merge-conflicts | MIT | https://github.com/mattpocock/skills/tree/ed37663cc5fbef691ddfecd080dff42f7e7e350d/skills/engineering/resolving-merge-conflicts | state-of-art-engineering |
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |

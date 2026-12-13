@@ -473,7 +473,7 @@
       "version": "1.0.0",
       "license": "MIT",
       "riskLevel": "low",
-      "source": "https://github.com/vercel-labs/agent-skills/tree/7c180d9044c9ae2b442b567aad4e42a28dd5ed62/skills/react-best-practices",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices",
       "detail": {
         "displayName": "React 性能最佳实践",
         "summary": "Vercel 工程团队官方 React/Next.js 性能规则集：70 条按影响力分级的规则，写码与评审两用。",
@@ -523,7 +523,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "riskLevel": "low",
-      "source": "https://github.com/github/awesome-copilot/tree/1f5644080a525d26a2e24f61a7609fb9b261c21a/skills/docs-sync-audit",
+      "source": "https://github.com/github/awesome-copilot/tree/661f6a79af554bc8dde726805b757a35b3a6224a/skills/docs-sync-audit",
       "detail": {
         "displayName": "Documentation Sync Audit",
         "summary": "Read-only comparison of documentation with code, configuration, commands, and user workflows, producing evidence-backed drift findings.",
@@ -537,10 +537,10 @@
       "category": "product",
       "tags": ["requirements", "prd", "specification", "ai-evaluation"],
       "runtime": ["portable"],
-      "version": "3.1.0",
+      "version": "3.2.0",
       "license": "Apache-2.0",
       "riskLevel": "low",
-      "source": "https://github.com/product-on-purpose/pm-skills/tree/9b920db418c5bf641edea9afb4915a286e1d42ea/skills/deliver-prd",
+      "source": "https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/deliver-prd",
       "detail": {
         "displayName": "产品需求文档（PRD）",
         "summary": "把问题、目标、可测试需求、范围、AI 行为证据与执行交接契约组织成工程可落地的 PRD。",
@@ -729,6 +729,23 @@
         "capabilities": ["单比例尺与接近性层级", "CSS 变量与框架实现规范", "光学对齐与无障碍底线检查"],
         "requirements": ["需要构建或审查界面布局、样式令牌或排版间距的任务"],
         "permissions": ["读取与修改目标界面样式或布局文件"]
+      }
+    },
+    "discover-competitive-analysis": {
+      "category": "product",
+      "tags": ["competitive-analysis", "market-research", "positioning", "strategy"],
+      "runtime": ["portable"],
+      "version": "2.3.0",
+      "license": "Apache-2.0",
+      "riskLevel": "low",
+      "source": "https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/discover-competitive-analysis",
+      "detail": {
+        "displayName": "竞品分析与定位研究",
+        "summary": "对比 3-5 家直接与间接竞品的功能、定价与定位，输出 2x2 定位图、差异化机会与可核验证据等级。",
+        "useCases": ["进入新市场前的竞品调研", "产品差异化与定价策略规划", "丢单原因与竞品优劣势复盘"],
+        "capabilities": ["功能对比矩阵", "定价结构比较", "2x2 定位图与空白机会", "证据置信度标注"],
+        "requirements": ["明确的目标市场或产品范围", "公开竞品资料或内置网页检索能力"],
+        "permissions": ["读取竞品公开资料", "写入竞品分析文档"]
       }
     }
   }

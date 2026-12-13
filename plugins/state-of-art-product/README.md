@@ -18,5 +18,6 @@ Skills:
 - `deliver-acceptance-criteria` (Apache-2.0)
 - `deliver-edge-cases` (Apache-2.0)
 - `deliver-prd` (Apache-2.0)
+- `discover-competitive-analysis` (Apache-2.0)
 - `discover-interview-synthesis` (Apache-2.0)
 - `docs-sync-audit` (MIT)

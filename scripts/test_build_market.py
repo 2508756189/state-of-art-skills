@@ -62,6 +62,27 @@ class BuildMarketTests(unittest.TestCase):
         self.assertNotIn("Maintainer standing instruction", sp_skill)
         self.assertTrue((sp_dir / "references" / "responsive-accessibility.md").exists())
 
+    def test_20261213_upstream_sync_and_competitive_analysis(self):
+        root = Path(__file__).parents[1] / "skills"
+        prd = root / "deliver-prd"
+        self.assertTrue((prd / "references" / "output.schema.json").is_file())
+        self.assertIn('version: "3.2.0"', (prd / "SKILL.md").read_text(encoding="utf-8"))
+
+        rbp = root / "react-best-practices"
+        self.assertFalse((rbp / "AGENTS.md").exists())
+        self.assertTrue((rbp / "REFERENCE.md").is_file())
+        self.assertIn("REFERENCE.md", (rbp / "SKILL.md").read_text(encoding="utf-8"))
+
+        dca = root / "discover-competitive-analysis"
+        dca_meta = build_market.parse_frontmatter(dca / "SKILL.md")
+        self.assertEqual(dca_meta["name"], "discover-competitive-analysis")
+        self.assertEqual(dca_meta["license"], "Apache-2.0")
+        self.assertTrue((dca / "LICENSE").is_file())
+        self.assertTrue((dca / "references" / "TEMPLATE.md").is_file())
+
+        dsa = root / "docs-sync-audit"
+        self.assertTrue((dsa / "tests" / "test_docs_drift.py").is_file())
+
     def test_registry_preserves_multiline_skill_descriptions(self):
         for style, expected in [
             ("|", "First line.\nSecond line.\n"),
@@ -387,6 +408,7 @@ class BuildMarketTests(unittest.TestCase):
                 b"---\r\n"
                 b"name: crlf-skill\r\n"
                 b"description: CRLF source should archive as LF.\r\n"
+                b"license: MIT\r\n"
                 b"---\r\n\r\n"
                 b"# CRLF\r\n"
             )
@@ -406,6 +428,11 @@ class BuildMarketTests(unittest.TestCase):
 
             self.assertNotIn(b"\r\n", data)
             self.assertIn(b"---\nname: crlf-skill\n", data)
+
+            plugin_skill = root / "plugins" / "state-of-art-workflow" / "skills" / "crlf-skill" / "SKILL.md"
+            self.assertTrue(plugin_skill.is_file())
+            self.assertNotIn(b"\r\n", plugin_skill.read_bytes())
+            build_market.validate_grok_marketplace(root, registry)
 
     def test_ignores_local_cache_and_backup_files(self):
         with tempfile.TemporaryDirectory() as tmp:

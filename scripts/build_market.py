@@ -740,7 +740,7 @@ def grok_marketplace_files(root: Path, registry: dict[str, Any]) -> dict[str, by
         files[f"{plugin_root}/README.md"] = readme.encode("utf-8")
         for item, skill_dir in zip(items, skill_dirs):
             for relative, data in (
-                (path.relative_to(skill_dir).as_posix(), path.read_bytes())
+                (path.relative_to(skill_dir).as_posix(), archive_file_bytes(path))
                 for path in skill_runtime_files(skill_dir)
             ):
                 files[f"{plugin_root}/skills/{item['id']}/{relative}"] = data
