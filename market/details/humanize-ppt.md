@@ -9,7 +9,7 @@ Market packaging omits upstream `examples/` and `docs/showcase/` (~50 MB of demo
 ### Portable And Antigravity Runtime Boundaries
 
 - **Brief & checkup director only:** `humanize-ppt` produces portable markdown + JSON contracts (`deck_brief.md`, `ast_outline.md`, `slide_plan.json`, `speaker_intent.md`, `asset_manifest.md`, `video_slots.json`, `outputs/presenter/presenter-shell.html`) and runs post-render checkups (`--qa-from <rendered.html|native.pptx>`). It never renders slides itself and does not require `guizang-ppt-skill`, `ppt-master`, `frontend-slides`, `beautiful-html-templates`, `remotion-*`, or `baoyu-image-gen` to be pre-installed.
-- **Local downstream pairing:** When pairing with locally installed skills or host-native capabilities (for example `anbeime-pptx-generator` for editable `.pptx`, HTML/CSS slides or `dashmotion` / `generative_ui` for interactive web decks, or native image/video tools instead of `baoyu-image-gen` / Codex CLI / Remotion), pass `--skip-install-check` and consume the generated semantic artifacts (`slide_plan.json`, `speaker_intent.md`, `asset_manifest.md`, `ppt-master-source.md`).
+- **Local downstream pairing:** When pairing with locally installed skills or host-native capabilities (for example `pptx` for editable `.pptx`, HTML/CSS slides or `dashmotion` / `generative_ui` for interactive web decks, or native image/video tools instead of `baoyu-image-gen` / Codex CLI / Remotion), pass `--skip-install-check` and consume the generated semantic artifacts (`slide_plan.json`, `speaker_intent.md`, `asset_manifest.md`, `ppt-master-source.md`).
 - **No implicit network cloning:** Always pass `--no-beautiful-auto-clone` unless the user explicitly approves cloning `beautiful-html-templates` from GitHub. Never install external skills or packages without explicit user confirmation.
 - **Safe output directory handling:** Point `--out` at a dedicated run directory. Never pass `--force` against a non-empty directory that is not already a Humanize PPT run unless the user confirms.
 
@@ -23,7 +23,7 @@ Humanize PPT is a **presentation system, born for the talk**: an **Outline Direc
 
 The presentation checkup in one sentence: it does not grade beauty, it grades the outline. It compares every rendered page against its outline page, pulls out the pages that can only be looked at but not spoken from, and keeps going until every page is one the speaker can stand up and present. A failed page holds only a few words without finishing its point, or fails the audience state transfer it promised.
 
-Humanize is broadly compatible with downstream renderers that consume plain markdown + JSON. Upstream-verified routes are: Chinese HTML -> `guizang-ppt-skill`; English HTML -> `frontend-slides` / `beautiful-html-templates`; native editable PowerPoint -> `ppt-master`. Other downstreams (including `anbeime-pptx-generator` or custom HTML decks) remain hot-pluggable via the same semantic artifacts (`slide_plan.json`, `speaker_intent.md`, `asset_manifest.md`). Support levels live in `registry/renderer_registry.json`.
+Humanize is broadly compatible with downstream renderers that consume plain markdown + JSON. Upstream-verified routes are: Chinese HTML -> `guizang-ppt-skill`; English HTML -> `frontend-slides` / `beautiful-html-templates`; native editable PowerPoint -> `ppt-master`. Other downstreams (including `pptx` or custom HTML decks) remain hot-pluggable via the same semantic artifacts (`slide_plan.json`, `speaker_intent.md`, `asset_manifest.md`). Support levels live in `registry/renderer_registry.json`.
 
 There are two human review gates before rendering: the **outline preview** (`--preview-outline` / `--confirm-outline`) and the renderer's style gate. HTML routes use Humanize's >=4 real-cover `--style-gallery`. PPT Master delegates to its native Confirm UI via `style_gallery_plan.json` + `commands/style-gallery/ppt-master-confirm-ui.md`.
 
@@ -82,7 +82,7 @@ P — Native Renderer Invocation (downstream)
   Hand the production brief / slide_plan.json to the chosen downstream renderer:
   - Installed upstream renderers: guizang-ppt-skill (zh HTML), frontend-slides /
     beautiful-html-templates (en HTML), ppt-master (native editable PPTX)
-  - Local portable alternatives: anbeime-pptx-generator (JSON -> .pptx) or clean HTML slides
+  - Local portable alternatives: pptx (pptxgenjs / OOXML -> .pptx) or clean HTML slides
 
 Q — Presentation Checkup (演讲体检) on the rendered artifact
   python scripts/humanize_ppt.py --qa-from <rendered.html|native.pptx> \

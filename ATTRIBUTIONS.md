@@ -47,13 +47,6 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 
 | Skill | Registry license | Source | Why it is excluded |
 | --- | --- | --- | --- |
-| anbeime-agent-team | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-agent-team | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
-| anbeime-content-research-writer | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-content-research-writer | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
-| anbeime-frontend-design | Complete terms in LICENSE.txt | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-frontend-design | Frontmatter says the terms are in LICENSE.txt, but that file is not in the skill directory. |
-| anbeime-multi-agent-meeting | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-multi-agent-meeting | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
-| anbeime-pptx-generator | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-pptx-generator | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
-| anbeime-product-manager-toolkit | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-product-manager-toolkit | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
-| anbeime-web-design-analyzer | review-required | https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-web-design-analyzer | No LICENSE file and no SPDX license in frontmatter. Upstream is not identified. |
 | compound | review-required | https://github.com/everyinc/compound-engineering-plugin | The skill says it is inspired by everyinc/compound-engineering-plugin and is not a vendored copy, but the file itself grants no license. |
 | ecc | review-required | https://github.com/affaan-m/ecc | The skill says it is inspired by affaan-m/ecc and is not a vendored copy, but the file itself grants no license. |
 | headroom | review-required | https://github.com/chopratejas/headroom | The skill says it is inspired by chopratejas/headroom and is not a vendored copy, but the file itself grants no license. |

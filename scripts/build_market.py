@@ -64,13 +64,6 @@ GROK_CATEGORY_COPY = {
     },
 }
 EXCLUSION_NOTES = {
-    "anbeime-agent-team": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
-    "anbeime-content-research-writer": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
-    "anbeime-frontend-design": "Frontmatter says the terms are in LICENSE.txt, but that file is not in the skill directory.",
-    "anbeime-multi-agent-meeting": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
-    "anbeime-pptx-generator": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
-    "anbeime-product-manager-toolkit": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
-    "anbeime-web-design-analyzer": "No LICENSE file and no SPDX license in frontmatter. Upstream is not identified.",
     "compound": "The skill says it is inspired by everyinc/compound-engineering-plugin and is not a vendored copy, but the file itself grants no license.",
     "ecc": "The skill says it is inspired by affaan-m/ecc and is not a vendored copy, but the file itself grants no license.",
     "headroom": "The skill says it is inspired by chopratejas/headroom and is not a vendored copy, but the file itself grants no license.",

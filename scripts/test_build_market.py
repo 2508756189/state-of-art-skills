@@ -16,7 +16,7 @@ class BuildMarketTests(unittest.TestCase):
 
         self.assertEqual(meta["name"], "humanize-ppt")
         self.assertEqual(meta["license"], "MIT")
-        self.assertIn("anbeime-pptx-generator", meta["description"])
+        self.assertIn("use pptx", meta["description"])
         self.assertIn("--no-beautiful-auto-clone", body)
         self.assertIn("--skip-install-check", body)
         self.assertTrue((package / "scripts" / "humanize_ppt.py").exists())

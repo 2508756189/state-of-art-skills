@@ -4,13 +4,6 @@ Use this file before syncing skills into a runtime.
 
 ## Portable Or Mostly Portable
 
-- `anbeime-agent-team`
-- `anbeime-content-research-writer`
-- `anbeime-frontend-design`
-- `anbeime-multi-agent-meeting`
-- `anbeime-product-manager-toolkit`
-- `anbeime-pptx-generator`
-- `anbeime-web-design-analyzer`
 - `compound`
 - `design-spacing-rhythm`
 - `differential-review`
@@ -46,7 +39,7 @@ Use this file before syncing skills into a runtime.
 - `test-gap-audit` is a direct MIT import from `github/awesome-copilot` at `f32d7c320d`; its `coverage_map.py` is naming-convention and git-path based, so an unmatched file is a lead rather than a finding, and it never runs the repository's test suite.
 - `web-design-guidelines` updated to upstream `53b6e3ddf9` (v1.1.0, risk lowered to `low`): rules are now bundled offline in `references/command.md` (pinned to `vercel-labs/web-interface-guidelines@434b7f91364665f2f733b310ec54809bf8f37937`, SHA-256 `d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234`), eliminating external `WebFetch` runtime dependencies.
 - `webapp-testing`, `mcp-builder`, `skill-creator`, and `humanize-ppt` bundle runnable local scripts; review before granting execution and keep them medium risk. `mcp-builder` remains pinned at `b29e7cf65e` while upstream `ca45fc496a` (v2 TypeScript SDK) stays deferred until unpinned `npx @modelcontextprotocol/codemod@latest` execution is scrubbed.
-- `humanize-ppt` is imported from `LearnPrompt/humanize-ppt` at `ff96752c04ce4902d9a714da9fb72db6c1fb4f4b` (v1.1.2, MIT) without upstream's ~50 MB `examples/` and `docs/showcase/` media; its `SKILL.md` narrows the trigger gate so it complements rather than collides with `anbeime-pptx-generator`, maps media/render handoffs cleanly for portable and Antigravity runtimes (`--skip-install-check`), and guards against implicit GitHub cloning via `--no-beautiful-auto-clone`.
+- `humanize-ppt` is imported from `LearnPrompt/humanize-ppt` at `ff96752c04ce4902d9a714da9fb72db6c1fb4f4b` (v1.1.2, MIT) without upstream's ~50 MB `examples/` and `docs/showcase/` media; its `SKILL.md` narrows the trigger gate so it complements rather than collides with direct `.pptx` creation/editing (`pptx`), maps media/render handoffs cleanly for portable and Antigravity runtimes (`--skip-install-check`), and guards against implicit GitHub cloning via `--no-beautiful-auto-clone`.
 - `domain-modeling` updated to `mattpocock/skills@2b7ab8c947` (v0.2.0): adopts `GLOSSARY.md` / `GLOSSARY-MAP.md` (with bolded cross-term relationships inside definitions) while keeping the local user-confirmation gate and legacy `CONTEXT.md` compatibility note.
 - `codebase-design` updated to `mattpocock/skills@7739eaed7f` (v0.1.2): adopts `GLOSSARY.md` references and fresh-context-window guidance while preserving the local opt-in gate for parallel sub-agents.
 - `resolving-merge-conflicts` was removed upstream in `mattpocock/skills@daa01d8aa6`; retained locally as a self-contained vendored MIT skill.

@@ -32,111 +32,6 @@
     }
   ],
   "skills": {
-    "anbeime-agent-team": {
-      "category": "workflow",
-      "tags": ["multi-agent", "team", "collaboration"],
-      "runtime": ["portable"],
-      "riskLevel": "medium",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-agent-team",
-      "detail": {
-        "displayName": "多智能体团队框架",
-        "summary": "组织多个角色型智能体协作完成复杂任务，并保留明确的角色分工与交付链路。",
-        "useCases": ["技术方案评审", "复杂系统构建", "多角色任务分派"],
-        "capabilities": ["角色编排", "协作流程", "共享上下文"],
-        "requirements": ["支持 Skill 的智能体客户端"],
-        "permissions": ["按任务需要读写项目文件"]
-      }
-    },
-    "anbeime-content-research-writer": {
-      "category": "product",
-      "tags": ["research", "writing", "content"],
-      "runtime": ["portable"],
-      "riskLevel": "low",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-content-research-writer",
-      "detail": {
-        "displayName": "内容研究写作助手",
-        "summary": "将调研、引用、提纲和章节迭代整合为可复用的内容生产流程。",
-        "useCases": ["研究报告", "行业文章", "方案材料"],
-        "capabilities": ["资料研究", "引用整理", "内容润色"],
-        "requirements": ["需要联网研究时由客户端提供网络能力"],
-        "permissions": ["读取参考资料", "写入内容文件"]
-      }
-    },
-    "anbeime-frontend-design": {
-      "category": "design",
-      "tags": ["frontend", "ui", "design"],
-      "runtime": ["portable"],
-      "riskLevel": "low",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-frontend-design",
-      "detail": {
-        "displayName": "前端体验设计",
-        "summary": "面向生产级前端界面的设计与实现规范，强化布局、层级和交互质感。",
-        "useCases": ["业务后台", "产品页面", "交互组件"],
-        "capabilities": ["界面设计", "组件实现", "响应式优化"],
-        "requirements": ["前端项目或页面需求"],
-        "permissions": ["读取和修改前端源文件"]
-      }
-    },
-    "anbeime-multi-agent-meeting": {
-      "category": "workflow",
-      "tags": ["meeting", "decision", "multi-agent"],
-      "runtime": ["portable"],
-      "riskLevel": "medium",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-multi-agent-meeting",
-      "detail": {
-        "displayName": "多智能体会议",
-        "summary": "模拟多个专业角色讨论并形成有依据的会议结论和行动项。",
-        "useCases": ["架构决策", "产品定价", "风险评估"],
-        "capabilities": ["角色讨论", "观点对比", "决策纪要"],
-        "requirements": ["明确的会议主题和目标"],
-        "permissions": ["读取会议背景资料", "写入会议记录"]
-      }
-    },
-    "anbeime-product-manager-toolkit": {
-      "category": "product",
-      "tags": ["product", "prd", "prioritization"],
-      "runtime": ["portable"],
-      "riskLevel": "low",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-product-manager-toolkit",
-      "detail": {
-        "displayName": "产品经理工具包",
-        "summary": "覆盖需求分析、优先级、访谈与 PRD 产出的产品管理工具集。",
-        "useCases": ["需求评审", "RICE 排序", "PRD 编写"],
-        "capabilities": ["需求分析", "用户研究", "路线规划"],
-        "requirements": ["产品背景或需求材料"],
-        "permissions": ["读取业务资料", "写入产品文档"]
-      }
-    },
-    "anbeime-pptx-generator": {
-      "category": "knowledge",
-      "tags": ["pptx", "presentations", "documents"],
-      "runtime": ["portable"],
-      "riskLevel": "medium",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-pptx-generator",
-      "detail": {
-        "displayName": "PPT 生成器",
-        "summary": "从结构化内容生成可编辑 PowerPoint，并提供布局、图表和校验能力。",
-        "useCases": ["路演汇报", "项目计划", "方案展示"],
-        "capabilities": ["PPTX 生成", "图表表格", "文件校验"],
-        "requirements": ["Python 3", "python-pptx、Pillow、openpyxl"],
-        "permissions": ["读取模板和素材", "写入 PPTX 文件"]
-      }
-    },
-    "anbeime-web-design-analyzer": {
-      "category": "design",
-      "tags": ["design-system", "screenshot", "frontend"],
-      "runtime": ["portable"],
-      "riskLevel": "high",
-      "source": "https://github.com/2508756189/state-of-art-skills/tree/main/skills/anbeime-web-design-analyzer",
-      "detail": {
-        "displayName": "网页设计分析器",
-        "summary": "从网页截图提取设计系统、排版和组件规律，辅助复刻与改版。",
-        "useCases": ["竞品页面分析", "设计系统提取", "前端提示词生成"],
-        "capabilities": ["截图分析", "视觉规范提取", "实现建议"],
-        "requirements": ["清晰网页截图", "Pillow>=10.0.0", "OpenAI API 凭证与联网能力"],
-        "permissions": ["读取图片", "将截图发送到 OpenAI API", "写入分析文档"]
-      }
-    },
     "dashmotion": {
       "category": "design",
       "tags": ["diagram", "architecture", "workflow", "mermaid", "html"],
@@ -672,7 +567,7 @@
         ],
         "requirements": [
           "Python 3 标准库即可运行 brief 与 OOXML 体检（无需外部 API key）",
-          "最终幻灯片渲染交由下游渲染器（如 anbeime-pptx-generator、HTML slides 或 ppt-master）"
+          "最终幻灯片渲染交由下游渲染器（如 pptx、HTML slides 或 ppt-master）"
         ],
         "permissions": [
           "读取原始材料与待体检的 HTML/PPTX 文件",
