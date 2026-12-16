@@ -418,7 +418,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "riskLevel": "low",
-      "source": "https://github.com/github/awesome-copilot/tree/661f6a79af554bc8dde726805b757a35b3a6224a/skills/docs-sync-audit",
+      "source": "https://github.com/github/awesome-copilot/tree/fb98e998b20657015b60e633b6102c16ec2ff4a4/skills/docs-sync-audit",
       "detail": {
         "displayName": "Documentation Sync Audit",
         "summary": "Read-only comparison of documentation with code, configuration, commands, and user workflows, producing evidence-backed drift findings.",

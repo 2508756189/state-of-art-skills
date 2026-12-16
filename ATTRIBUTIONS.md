@@ -22,7 +22,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | differential-review | CC-BY-SA-4.0 | https://github.com/trailofbits/skills/tree/14e5a1070020c5d101e8362756f3201fb677b467/plugins/differential-review/skills/differential-review | state-of-art-engineering |
 | discover-competitive-analysis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/discover-competitive-analysis | state-of-art-product |
 | discover-interview-synthesis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/discover-interview-synthesis | state-of-art-product |
-| docs-sync-audit | MIT | https://github.com/github/awesome-copilot/tree/661f6a79af554bc8dde726805b757a35b3a6224a/skills/docs-sync-audit | state-of-art-product |
+| docs-sync-audit | MIT | https://github.com/github/awesome-copilot/tree/fb98e998b20657015b60e633b6102c16ec2ff4a4/skills/docs-sync-audit | state-of-art-product |
 | domain-modeling | MIT | https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling | state-of-art-engineering |
 | grok-api-quickstart | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-api-quickstart | state-of-art-grok |
 | grok-build-skill-author | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-build-skill-author | state-of-art-grok |
