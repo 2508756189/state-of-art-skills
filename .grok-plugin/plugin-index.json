@@ -61,6 +61,10 @@
             "description": "Audit MCP client and server configuration files for exposed credentials, unsafe shell launchers, unpinned package runne…"
           },
           {
+            "name": "receipts",
+            "description": "Evidence-based completion receipts and living RECEIPTS.md ledgers for coding projects. Activate when asked how done, fa…"
+          },
+          {
             "name": "resolving-merge-conflicts",
             "description": "Use when you need to resolve an in-progress git merge/rebase conflict."
           },

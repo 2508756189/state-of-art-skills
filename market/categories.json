@@ -642,6 +642,23 @@
         "requirements": ["明确的目标市场或产品范围", "公开竞品资料或内置网页检索能力"],
         "permissions": ["读取竞品公开资料", "写入竞品分析文档"]
       }
+    },
+    "receipts": {
+      "category": "engineering",
+      "tags": ["readiness", "verification", "evidence", "milestones", "receipts"],
+      "runtime": ["portable"],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "low",
+      "source": "https://github.com/github/awesome-copilot/tree/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/receipts",
+      "detail": {
+        "displayName": "交付证据清单（Receipts）",
+        "summary": "以可复核运行/构建证据替代主观完成度判断，区分 demo-ready 与 finished-for-bar，并可维护增量 RECEIPTS.md 账本。",
+        "useCases": ["评估项目、里程碑或版本是否真正达到交付标准", "将“已完成”声明对照测试、CI 与本地实际运行证据核验", "按需生成或增量更新 RECEIPTS.md 交付账本与风险清单"],
+        "capabilities": ["区分 seen running / dated proof / code only / docs only 证据等级", "识别 mock 掩盖与跳过套件等“纸面通过”陷阱", "输出 3 秒摘要计分卡、区间工时估计与增量快照"],
+        "requirements": ["本地工作区或待评估代码仓库（纯指令技能，无外部二进制依赖）"],
+        "permissions": ["只读访问非敏感代码、测试与 CI 配置", "仅在确认后写入或更新 RECEIPTS.md"]
+      }
     }
   }
 }

@@ -32,6 +32,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | mcp-release-qa | MIT | https://github.com/github/awesome-copilot/tree/60dcb901abbd87609d93d6281f1916c22b8bbd8c/skills/mcp-release-qa | state-of-art-engineering |
 | mcp-security-audit | MIT | https://github.com/github/awesome-copilot/tree/e95bd8c4ba65454121f86a7ad0d3ed17ab0bcf37/skills/mcp-security-audit | state-of-art-engineering |
 | react-best-practices | MIT | https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices | state-of-art-engineering |
+| receipts | MIT | https://github.com/github/awesome-copilot/tree/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/receipts | state-of-art-engineering |
 | resolving-merge-conflicts | MIT | https://github.com/mattpocock/skills/tree/ed37663cc5fbef691ddfecd080dff42f7e7e350d/skills/engineering/resolving-merge-conflicts | state-of-art-engineering |
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |

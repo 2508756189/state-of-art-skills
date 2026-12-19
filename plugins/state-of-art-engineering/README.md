@@ -24,6 +24,7 @@ Skills:
 - `mcp-release-qa` (MIT)
 - `mcp-security-audit` (MIT)
 - `react-best-practices` (MIT)
+- `receipts` (MIT)
 - `resolving-merge-conflicts` (MIT)
 - `security-best-practices` (Apache-2.0)
 - `test-driven-development` (MIT)
