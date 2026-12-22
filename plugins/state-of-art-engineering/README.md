@@ -19,6 +19,7 @@ Skills:
 - `diagnosing-bugs` (MIT)
 - `differential-review` (CC-BY-SA-4.0)
 - `domain-modeling` (MIT)
+- `github-actions-hardening` (MIT)
 - `mcp-builder` (Apache-2.0)
 - `mcp-implementation-security-review` (MIT)
 - `mcp-release-qa` (MIT)

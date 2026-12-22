@@ -45,6 +45,10 @@
             "description": "Build and sharpen a project's domain model. Use when discussing codebase or domain terminology, defining a ubiquitous l…"
           },
           {
+            "name": "github-actions-hardening",
+            "description": "Security hardening reviewer for GitHub Actions workflow files (.github/workflows/*.yml). Reasons about the Actions thre…"
+          },
+          {
             "name": "mcp-builder",
             "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external service…"
           },

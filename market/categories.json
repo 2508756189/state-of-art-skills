@@ -643,6 +643,45 @@
         "permissions": ["读取竞品公开资料", "写入竞品分析文档"]
       }
     },
+    "github-actions-hardening": {
+      "category": "engineering",
+      "tags": [
+        "github-actions",
+        "ci-cd",
+        "security",
+        "hardening",
+        "workflows"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "low",
+      "source": "https://github.com/github/awesome-copilot/tree/162f673bfd07588d9b5ae48517b5327cbe93dc54/skills/github-actions-hardening",
+      "detail": {
+        "displayName": "GitHub Actions 安全加固审查",
+        "summary": "围绕触发器信任边界、表达式脚本注入、Action SHA 固定、最小权限与密钥卫生对 .github/workflows/*.yml 执行只读安全加固审查。",
+        "useCases": [
+          "审查现有 .github/workflows/*.yml 的 CI/CD 安全隐患",
+          "编写新工作流前检查触发器与权限最小化",
+          "排查 pull_request_target、脚本注入与可变标签引用"
+        ],
+        "capabilities": [
+          "工作流触发器信任级别映射",
+          "${{ }} 脚本注入与 GITHUB_ENV 注入检查",
+          "第三方 Action 40 位 SHA 固定与 OIDC/权限审计",
+          "带前后对比 YAML 修复建议的只读报告"
+        ],
+        "requirements": [
+          "本地工作区中的 .github/workflows/*.yml 或待审查工作流定义（纯指令技能，无外部二进制依赖）"
+        ],
+        "permissions": [
+          "只读访问工作流 YAML 与引用 Action",
+          "仅向用户输出审查报告，不自动修改文件"
+        ]
+      }
+    },
     "receipts": {
       "category": "engineering",
       "tags": ["readiness", "verification", "evidence", "milestones", "receipts"],
