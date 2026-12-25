@@ -2,7 +2,7 @@
 
 ## Source And Curation
 
-Source: https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling
+Source: https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling (ADR-FORMAT.md intentionally held at 2b7ab8c947 to retain Status frontmatter instead of deleting superseded ADRs)
 
 This market entry preserves the upstream domain-modeling workflow (including the `GLOSSARY.md` / `GLOSSARY-MAP.md` convention and bolded cross-term relationships inside definitions). It is intended for deliberate, user-approved domain work; do not create or rewrite `GLOSSARY.md` (or legacy `CONTEXT.md`) or ADR files without confirming the target and scope. If an existing repository already uses `CONTEXT.md` / `CONTEXT-MAP.md`, follow the repo's established filename unless the user asks to rename it.
 
@@ -10,7 +10,7 @@ Actively build and sharpen the project's domain model as you design. This is the
 
 ## File structure
 
-Most repos have a single context:
+Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
 
 ```
 /
@@ -49,6 +49,10 @@ When the user uses a term that conflicts with the existing language in `GLOSSARY
 ### Sharpen fuzzy language
 
 When the user uses vague or overloaded terms, propose a precise canonical term. "You're saying 'account': do you mean the Customer or the User? Those are different things."
+
+### Qualify generic nouns
+
+When a generic noun (action, event, status, type) would mean two things in one context, **qualify** it with the concept that owns it: **Message Action**, not **Action**. Across contexts, leave it bare: the context already **qualifies** it.
 
 ### Discuss concrete scenarios
 

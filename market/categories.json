@@ -215,10 +215,10 @@
       "category": "engineering",
       "tags": ["domain", "architecture", "glossary", "adr"],
       "runtime": ["portable"],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
       "riskLevel": "medium",
-      "source": "https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling",
+      "source": "https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling",
       "detail": {
         "displayName": "领域建模",
         "summary": "澄清业务术语、关系边界和架构决策，并在用户确认后沉淀到 GLOSSARY.md（兼容既有 CONTEXT.md）与 ADR。",
@@ -679,6 +679,44 @@
         "permissions": [
           "只读访问工作流 YAML 与引用 Action",
           "仅向用户输出审查报告，不自动修改文件"
+        ]
+      }
+    },
+    "statistical-analysis": {
+      "category": "product",
+      "tags": [
+        "statistics",
+        "data-analysis",
+        "hypothesis-testing",
+        "outliers",
+        "metrics"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "riskLevel": "low",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis",
+      "detail": {
+        "displayName": "统计分析与假设检验",
+        "summary": "提供描述性统计、趋势与季节性分析、异常值排查、假设检验选型以及防辛普森悖论/多重检验谬误的定量分析方法。",
+        "useCases": [
+          "分析业务指标分布、分位数与偏态",
+          "执行 A/B 测试、前后对比与显著性检验",
+          "排查异常值与时间序列突变并规避统计误判"
+        ],
+        "capabilities": [
+          "均值/中位数/IQR/分位数分布刻画",
+          "移动平均、同环比与区间预测基线",
+          "Z-score/IQR 异常值分层核查",
+          "常见假设检验选型与统计陷阱核对"
+        ],
+        "requirements": [
+          "待分析的定量数据集或实验指标（纯方法论技能，无外部 CLI/MCP 强依赖）"
+        ],
+        "permissions": [
+          "只读分析用户提供的数据与指标结果"
         ]
       }
     },

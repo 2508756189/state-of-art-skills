@@ -21,3 +21,4 @@ Skills:
 - `discover-competitive-analysis` (Apache-2.0)
 - `discover-interview-synthesis` (Apache-2.0)
 - `docs-sync-audit` (MIT)
+- `statistical-analysis` (Apache-2.0)

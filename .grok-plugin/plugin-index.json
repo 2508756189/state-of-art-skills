@@ -156,6 +156,10 @@
           {
             "name": "docs-sync-audit",
             "description": "Run a read-only documentation drift audit for a feature, PR, branch, release, API, configuration change, workflow, CLI,…"
+          },
+          {
+            "name": "statistical-analysis",
+            "description": "Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. Use w…"
           }
         ]
       }

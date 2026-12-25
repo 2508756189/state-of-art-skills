@@ -23,7 +23,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | discover-competitive-analysis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/3c3f17a1ca290f05b6aca5c7be0012711756be14/skills/discover-competitive-analysis | state-of-art-product |
 | discover-interview-synthesis | Apache-2.0 | https://github.com/product-on-purpose/pm-skills/tree/f943d9589bfe9db06fac2641f9740987ff9b3aee/skills/discover-interview-synthesis | state-of-art-product |
 | docs-sync-audit | MIT | https://github.com/github/awesome-copilot/tree/fb98e998b20657015b60e633b6102c16ec2ff4a4/skills/docs-sync-audit | state-of-art-product |
-| domain-modeling | MIT | https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling | state-of-art-engineering |
+| domain-modeling | MIT | https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling | state-of-art-engineering |
 | github-actions-hardening | MIT | https://github.com/github/awesome-copilot/tree/162f673bfd07588d9b5ae48517b5327cbe93dc54/skills/github-actions-hardening | state-of-art-engineering |
 | grok-api-quickstart | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-api-quickstart | state-of-art-grok |
 | grok-build-skill-author | MIT | https://github.com/2508756189/state-of-art-skills/tree/main/skills/grok-build-skill-author | state-of-art-grok |
@@ -37,6 +37,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | resolving-merge-conflicts | MIT | https://github.com/mattpocock/skills/tree/ed37663cc5fbef691ddfecd080dff42f7e7e350d/skills/engineering/resolving-merge-conflicts | state-of-art-engineering |
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |
+| statistical-analysis | Apache-2.0 | https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis | state-of-art-product |
 | supermemory | Apache-2.0 | https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory | state-of-art-knowledge |
 | taste-skill | MIT | https://github.com/leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/taste-skill | state-of-art-design |
 | test-driven-development | MIT | https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development | state-of-art-engineering |

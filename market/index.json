@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.3",
-  "generatedAt": "2026-12-22T02:06:40Z",
+  "generatedAt": "2026-12-25T02:07:25Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -760,9 +760,9 @@
         "portable": "~/.agents/skills/domain-modeling",
         "grok": "~/.grok/skills/domain-modeling"
       },
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
-      "source": "https://github.com/mattpocock/skills/tree/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b/skills/engineering/domain-modeling",
+      "source": "https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling",
       "riskLevel": "medium",
       "path": "skills/domain-modeling",
       "detail": {
@@ -790,13 +790,13 @@
       },
       "archive": {
         "path": "dist/skills/domain-modeling.zip",
-        "sha256": "ba320259cdea01c9f5fede354f501a192419af21ca8b61550ec76c818441a36b",
-        "size": 5906
+        "sha256": "f4cadf1f911f4f0826f5f95c753e725abb208f61dcf03bea55f12d991117fb87",
+        "size": 6137
       },
       "teleagentArchive": {
         "path": "dist/teleagent/domain-modeling.zip",
-        "sha256": "08a9ad2bd3b9254ff7f3eac71223d61cabebf030fba26e667803cef2a1aff55c",
-        "size": 5746
+        "sha256": "efd9738f26c3f9ff16367a2859d26514cbec3fdb6dc62a5a2bdd0f6e1f1316c3",
+        "size": 5977
       }
     },
     {
@@ -1723,6 +1723,65 @@
         "path": "dist/teleagent/skill-creator.zip",
         "sha256": "995a07458271b6b02c7b543fc3eac1f3965e66b1f7926e2b91a02b0887ab1ae9",
         "size": 72480
+      }
+    },
+    {
+      "id": "statistical-analysis",
+      "name": "statistical-analysis",
+      "description": "Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. Use when analyzing distributions, testing for significance, detecting anomalies, computing correlations, or interpreting statistical results.",
+      "category": "product",
+      "tags": [
+        "statistics",
+        "data-analysis",
+        "hypothesis-testing",
+        "outliers",
+        "metrics"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/statistical-analysis",
+        "claude": "~/.claude/skills/statistical-analysis",
+        "portable": "~/.agents/skills/statistical-analysis",
+        "grok": "~/.grok/skills/statistical-analysis"
+      },
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis",
+      "riskLevel": "low",
+      "path": "skills/statistical-analysis",
+      "detail": {
+        "displayName": "统计分析与假设检验",
+        "summary": "提供描述性统计、趋势与季节性分析、异常值排查、假设检验选型以及防辛普森悖论/多重检验谬误的定量分析方法。",
+        "useCases": [
+          "分析业务指标分布、分位数与偏态",
+          "执行 A/B 测试、前后对比与显著性检验",
+          "排查异常值与时间序列突变并规避统计误判"
+        ],
+        "capabilities": [
+          "均值/中位数/IQR/分位数分布刻画",
+          "移动平均、同环比与区间预测基线",
+          "Z-score/IQR 异常值分层核查",
+          "常见假设检验选型与统计陷阱核对"
+        ],
+        "requirements": [
+          "待分析的定量数据集或实验指标（纯方法论技能，无外部 CLI/MCP 强依赖）"
+        ],
+        "permissions": [
+          "只读分析用户提供的数据与指标结果"
+        ],
+        "markdownPath": "details/statistical-analysis.md"
+      },
+      "archive": {
+        "path": "dist/skills/statistical-analysis.zip",
+        "sha256": "e6af49458b23ce360179518ed3471dce593465c3218fe1c652220f01e6dc8f48",
+        "size": 8932
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/statistical-analysis.zip",
+        "sha256": "555b7cddeb5624a0e4ec78023d53c0ea46469eec2bb78572c4511a60d0ad3e71",
+        "size": 8848
       }
     },
     {
