@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.3",
-  "generatedAt": "2026-12-25T02:07:25Z",
+  "generatedAt": "2026-12-28T02:06:12Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -2134,6 +2134,67 @@
         "path": "dist/teleagent/web-design-guidelines.zip",
         "sha256": "1b93b1e7181aa9b379d836c6e75b0f8cf645c70099526aac08629bdc2d667cf8",
         "size": 5133
+      }
+    },
+    {
+      "id": "web-performance-investigation",
+      "name": "web-performance-investigation",
+      "description": "Audit web performance experiments and choose a first optimization from traces. Use for matched control and treatment runs, startup and readiness critical paths, Web Vitals tradeoffs, or lazy-loading decisions. Distinguishes causal evidence from release or smoke comparisons. Not a tool-specific guide to capturing traces.",
+      "category": "engineering",
+      "tags": [
+        "performance",
+        "web-vitals",
+        "lcp",
+        "traces",
+        "experiments",
+        "frontend"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "installTargets": {
+        "codex": "~/.codex/skills/web-performance-investigation",
+        "claude": "~/.claude/skills/web-performance-investigation",
+        "portable": "~/.agents/skills/web-performance-investigation",
+        "grok": "~/.grok/skills/web-performance-investigation"
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/web-performance-investigation",
+      "riskLevel": "low",
+      "path": "skills/web-performance-investigation",
+      "detail": {
+        "displayName": "Web 性能实验与关键路径排查",
+        "summary": "面向前端与页面加载优化的因果证据审查方法：核验对照/实验组构建来源、保留原始运行、分析关键路径松弛度、事件循环绘制顺序与 Web Vitals 权衡。",
+        "useCases": [
+          "审查前端性能优化实验的对照组/实验组归因有效性",
+          "结合 Trace 分析启动/就绪关键路径、松弛度与事件循环绘制顺序",
+          "权衡自定义就绪指标与 FCP/LCP/CLS/TBT/INP 及懒加载副作用"
+        ],
+        "capabilities": [
+          "构建与运行来源预检与不可归因隔离",
+          "单时间轴瀑布与关键路径松弛度 min(X, slack) 计算",
+          "微任务/动画帧与绘制顺序辨析",
+          "结构化性能证据报告模板与可回滚单变量干预建议"
+        ],
+        "requirements": [
+          "前端页面性能 Trace、日志或待评估的性能实验方案（纯方法论技能，不绑定特定采集器）"
+        ],
+        "permissions": [
+          "只读分析脱敏后的性能 Trace、配置与代码路径",
+          "仅在确认后输出或写入证据报告"
+        ],
+        "markdownPath": "details/web-performance-investigation.md"
+      },
+      "archive": {
+        "path": "dist/skills/web-performance-investigation.zip",
+        "sha256": "9e312442284e35e6d65087dca003ece65a6e1d41e2061a36370d771932959c08",
+        "size": 12535
+      },
+      "teleagentArchive": {
+        "path": "dist/teleagent/web-performance-investigation.zip",
+        "sha256": "fbbe438cafb36d4361972ff4f4025cacc776302f311c67e6e8a2b76d0643647d",
+        "size": 12295
       }
     },
     {

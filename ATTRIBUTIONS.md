@@ -44,6 +44,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | test-gap-audit | MIT | https://github.com/github/awesome-copilot/tree/f32d7c320d/skills/test-gap-audit | state-of-art-engineering |
 | unit-test-vue-pinia | MIT | https://github.com/github/awesome-copilot/tree/314cf968ab643bc0ad1488e98e6e7893b752004a/skills/unit-test-vue-pinia | state-of-art-engineering |
 | web-design-guidelines | MIT | https://github.com/vercel-labs/agent-skills/tree/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines | state-of-art-design |
+| web-performance-investigation | MIT | https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/web-performance-investigation | state-of-art-engineering |
 | webapp-testing | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/webapp-testing | state-of-art-engineering |
 
 ## Held out of the Grok marketplace

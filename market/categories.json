@@ -720,6 +720,46 @@
         ]
       }
     },
+    "web-performance-investigation": {
+      "category": "engineering",
+      "tags": [
+        "performance",
+        "web-vitals",
+        "lcp",
+        "traces",
+        "experiments",
+        "frontend"
+      ],
+      "runtime": [
+        "portable"
+      ],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "low",
+      "source": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/web-performance-investigation",
+      "detail": {
+        "displayName": "Web 性能实验与关键路径排查",
+        "summary": "面向前端与页面加载优化的因果证据审查方法：核验对照/实验组构建来源、保留原始运行、分析关键路径松弛度、事件循环绘制顺序与 Web Vitals 权衡。",
+        "useCases": [
+          "审查前端性能优化实验的对照组/实验组归因有效性",
+          "结合 Trace 分析启动/就绪关键路径、松弛度与事件循环绘制顺序",
+          "权衡自定义就绪指标与 FCP/LCP/CLS/TBT/INP 及懒加载副作用"
+        ],
+        "capabilities": [
+          "构建与运行来源预检与不可归因隔离",
+          "单时间轴瀑布与关键路径松弛度 min(X, slack) 计算",
+          "微任务/动画帧与绘制顺序辨析",
+          "结构化性能证据报告模板与可回滚单变量干预建议"
+        ],
+        "requirements": [
+          "前端页面性能 Trace、日志或待评估的性能实验方案（纯方法论技能，不绑定特定采集器）"
+        ],
+        "permissions": [
+          "只读分析脱敏后的性能 Trace、配置与代码路径",
+          "仅在确认后输出或写入证据报告"
+        ]
+      }
+    },
     "receipts": {
       "category": "engineering",
       "tags": ["readiness", "verification", "evidence", "milestones", "receipts"],

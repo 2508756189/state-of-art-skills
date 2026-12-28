@@ -31,4 +31,5 @@ Skills:
 - `test-driven-development` (MIT)
 - `test-gap-audit` (MIT)
 - `unit-test-vue-pinia` (MIT)
+- `web-performance-investigation` (MIT)
 - `webapp-testing` (Apache-2.0)
