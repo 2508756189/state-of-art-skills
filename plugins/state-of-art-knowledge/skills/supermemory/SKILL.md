@@ -7,7 +7,7 @@ description: Build AI applications with Supermemory v5 persistent memory, user p
 
 Supermemory stores documents, extracts memories from them, and serves three things back: ranked search results, a maintained profile per subject, and the source chunks. Every call is scoped to one **namespace**: a user id, a project id, or any boundary you want isolated.
 
-This skill documents **v5**. The legacy v3 and v4 API is deprecated and shuts down on December 31, 2026. If you see `containerTag`, `customId`, `/v3/`, or `/v4/` in a codebase, it is on the legacy API; `npx supermemory@latest migrate` (run only with explicit user confirmation; never auto-run unpinned `@latest` commands) launches a coding agent that upgrades it.
+This skill documents **v5**. The legacy v3 and v4 API is deprecated and no longer maintained. If you see `containerTag`, `customId`, `/v3/`, or `/v4/` in a codebase, it is on the legacy API; `npx supermemory@latest migrate` (run only with explicit user confirmation; never auto-run unpinned `@latest` commands) launches a coding agent that upgrades it.
 
 ## Versions this skill matches
 
@@ -175,7 +175,7 @@ Live sources of truth: the [v5 API reference](https://api.supermemory.ai/v5/refe
 
 ## Source
 
-Synced from `supermemoryai/supermemory` at commit `df8f44b73652dc28f7a37ec0c4c355bcb3ef6721`, path `skills/supermemory`, under the upstream Apache-2.0 license, with a local safety overlay for this Skill Market. Upstream `README.md` is intentionally omitted because it duplicates installation prose rather than runtime skill instructions.
+Synced from `supermemoryai/supermemory` at commit `56fcad606a7b02eabf75e41f95288c7965a8b3d9`, path `skills/supermemory`, under the upstream Apache-2.0 license, with a local safety overlay for this Skill Market. Upstream `README.md` is intentionally omitted because it duplicates installation prose rather than runtime skill instructions.
 
 ## Local Safety Overlay
 

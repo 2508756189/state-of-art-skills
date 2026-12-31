@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.3",
-  "generatedAt": "2026-12-28T02:06:12Z",
+  "generatedAt": "2026-12-31T02:03:28Z",
   "repository": "https://github.com/2508756189/state-of-art-skills",
   "categories": [
     {
@@ -1803,9 +1803,9 @@
         "portable": "~/.agents/skills/supermemory",
         "grok": "~/.grok/skills/supermemory"
       },
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "Apache-2.0",
-      "source": "https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory",
+      "source": "https://github.com/supermemoryai/supermemory/tree/56fcad606a7b02eabf75e41f95288c7965a8b3d9/skills/supermemory",
       "riskLevel": "medium",
       "path": "skills/supermemory",
       "detail": {
@@ -1832,13 +1832,13 @@
       },
       "archive": {
         "path": "dist/skills/supermemory.zip",
-        "sha256": "22a9455859cf617af99184338940079da81ef494c5b4028cdcc66aa740aca373",
-        "size": 49095
+        "sha256": "c53e1a208371f58fc3b8b8b0a89ae8755a93191595245d4139022de0c7272136",
+        "size": 49043
       },
       "teleagentArchive": {
         "path": "dist/teleagent/supermemory.zip",
-        "sha256": "88e0c93c8e459841ebd0d33f535780c100a3e1d679b3929855cae97278267e8a",
-        "size": 48903
+        "sha256": "5050b674436875c7580840e15be53abf3dae6ef5b90eb8b562107d9e3d7a0ef0",
+        "size": 48851
       }
     },
     {

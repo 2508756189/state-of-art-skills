@@ -38,7 +38,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |
 | statistical-analysis | Apache-2.0 | https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis | state-of-art-product |
-| supermemory | Apache-2.0 | https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory | state-of-art-knowledge |
+| supermemory | Apache-2.0 | https://github.com/supermemoryai/supermemory/tree/56fcad606a7b02eabf75e41f95288c7965a8b3d9/skills/supermemory | state-of-art-knowledge |
 | taste-skill | MIT | https://github.com/leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/taste-skill | state-of-art-design |
 | test-driven-development | MIT | https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development | state-of-art-engineering |
 | test-gap-audit | MIT | https://github.com/github/awesome-copilot/tree/f32d7c320d/skills/test-gap-audit | state-of-art-engineering |

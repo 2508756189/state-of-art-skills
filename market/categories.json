@@ -249,10 +249,10 @@
       "category": "knowledge",
       "tags": ["memory", "knowledge", "retrieval"],
       "runtime": ["portable"],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "Apache-2.0",
       "riskLevel": "medium",
-      "source": "https://github.com/supermemoryai/supermemory/tree/df8f44b73652dc28f7a37ec0c4c355bcb3ef6721/skills/supermemory",
+      "source": "https://github.com/supermemoryai/supermemory/tree/56fcad606a7b02eabf75e41f95288c7965a8b3d9/skills/supermemory",
       "detail": {
         "displayName": "长期记忆与知识检索",
         "summary": "基于 Supermemory v5 命名空间 API 与 SDK 沉淀文档、用户画像和长期记忆，并在后续任务中检索复用。",
