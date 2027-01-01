@@ -28,6 +28,7 @@ Skills:
 - `receipts` (MIT)
 - `resolving-merge-conflicts` (MIT)
 - `security-best-practices` (Apache-2.0)
+- `skill-distribution-audit` (MIT)
 - `test-driven-development` (MIT)
 - `test-gap-audit` (MIT)
 - `unit-test-vue-pinia` (MIT)

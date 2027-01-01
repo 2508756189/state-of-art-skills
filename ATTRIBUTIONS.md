@@ -37,6 +37,7 @@ Skills that fail that test stay in `skills/` and `market/index.json` so existing
 | resolving-merge-conflicts | MIT | https://github.com/mattpocock/skills/tree/ed37663cc5fbef691ddfecd080dff42f7e7e350d/skills/engineering/resolving-merge-conflicts | state-of-art-engineering |
 | security-best-practices | Apache-2.0 | https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices | state-of-art-engineering |
 | skill-creator | Apache-2.0 | https://github.com/anthropics/skills/tree/b29e7cf65e5cb78a5ac33d582270551bc74a14eb/skills/skill-creator | state-of-art-workflow |
+| skill-distribution-audit | MIT | https://github.com/github/awesome-copilot/tree/a76e5d427864407dd014a49602153da65083da3e/skills/skill-distribution-audit | state-of-art-engineering |
 | statistical-analysis | Apache-2.0 | https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis | state-of-art-product |
 | supermemory | Apache-2.0 | https://github.com/supermemoryai/supermemory/tree/56fcad606a7b02eabf75e41f95288c7965a8b3d9/skills/supermemory | state-of-art-knowledge |
 | taste-skill | MIT | https://github.com/leonxlnx/taste-skill/tree/e988add20dab0fa97d7a76781c48961c8184288e/skills/taste-skill | state-of-art-design |

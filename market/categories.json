@@ -776,6 +776,23 @@
         "requirements": ["本地工作区或待评估代码仓库（纯指令技能，无外部二进制依赖）"],
         "permissions": ["只读访问非敏感代码、测试与 CI 配置", "仅在确认后写入或更新 RECEIPTS.md"]
       }
+    },
+    "skill-distribution-audit": {
+      "category": "engineering",
+      "tags": ["skills", "distribution", "manifest", "audit", "packaging"],
+      "runtime": ["portable"],
+      "version": "0.1.0",
+      "license": "MIT",
+      "riskLevel": "low",
+      "source": "https://github.com/github/awesome-copilot/tree/a76e5d427864407dd014a49602153da65083da3e/skills/skill-distribution-audit",
+      "detail": {
+        "displayName": "技能分发与清单一致性审计",
+        "summary": "发布前审计技能集合的预期公开集、分发清单与实际发现输出，定位遗漏、模板/归档泄漏、重名冲突与清单漂移，并内置零依赖 Node.js 集合比对脚本。",
+        "useCases": ["技能市场或插件包发布前一致性核验", "排查安装器遗漏技能或泄漏模板/草稿目录", "核对分发清单与客户端实际发现列表的精确差异"],
+        "capabilities": ["三层身份对账（源策略 / 清单 / 发现输出）", "识别总数相等但身份漂移与重名冲突", "只读零依赖 compare-discovery.mjs 脚本与 7 项回归单测"],
+        "requirements": ["Node.js 20+ 运行内置比对脚本与测试（无第三方包依赖）"],
+        "permissions": ["只读读取源目录、清单与发现输出快照", "输出审计报告 JSON/Markdown，不执行被审技能脚本"]
+      }
     }
   }
 }
